@@ -28,11 +28,11 @@ st.textContent =
   '#bp-in.compact .bp-fig .xlfig svg{max-height:18vh}' +
   '#bp .bp-fig table.xl{border-collapse:collapse;width:100%;' +
   '  font-size:clamp(12px,1.05vw,19px);font-family:"Malgun Gothic",sans-serif}' +
-  '#bp .bp-fig table.xl th,#bp .bp-fig table.xl td{border:1px solid #2f3b4f;padding:4px 8px;text-align:left}' +
-  '#bp .bp-fig table.xl th{background:#1f2836;font-weight:800;color:#cfe4ff}' +
-  '#bp .bp-fig table.xl td.k{color:#9fe0ff;font-weight:800;white-space:nowrap;font-family:Consolas,monospace}' +
-  '#bp .bp-fig .xlcap{font-size:clamp(11px,1vw,16px);color:#9fb3cc;text-align:center;line-height:1.4}' +
-  '#bp code{font-family:Consolas,monospace;background:#0f1826;border:1px solid #2f3b4f;' +
+  '#bp .bp-fig table.xl th,#bp .bp-fig table.xl td{border:1px solid #cbd5e1;padding:4px 8px;text-align:left}' +
+  '#bp .bp-fig table.xl th{background:#f3f6fc;font-weight:800;color:#1c2430}' +
+  '#bp .bp-fig table.xl td.k{color:#1d4ed8;font-weight:800;white-space:nowrap;font-family:Consolas,monospace}' +
+  '#bp .bp-fig .xlcap{font-size:clamp(11px,1vw,16px);color:#4b5263;font-weight:700;text-align:center;line-height:1.4}' +
+  '#bp code{font-family:Consolas,monospace;background:#f1f5f9;border:1px solid #cbd5e1;' +
   '  border-radius:5px;padding:1px 5px}';
 document.head.appendChild(st);
 
@@ -54,11 +54,11 @@ function S(w, h, body, cap) {
 }
 function box(x, y, w, h, fill, stroke) {
   return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="8" fill="' +
-    (fill || '#1f2836') + '" stroke="' + (stroke || '#4f7cff') + '" stroke-width="2"/>';
+    (fill || '#f3f6fc') + '" stroke="' + (stroke || '#4f7cff') + '" stroke-width="2"/>';
 }
 function tx(x, y, s, size, weight, fill) {
   return '<text x="' + x + '" y="' + y + '" text-anchor="middle" font-size="' + (size || 15) +
-    '" font-weight="' + (weight || 700) + '" fill="' + (fill || '#eef3fb') +
+    '" font-weight="' + (weight || 700) + '" fill="' + (fill || '#1c2430') +
     '" font-family="Malgun Gothic,sans-serif">' + s + '</text>';
 }
 
@@ -70,11 +70,11 @@ FIG.parts = function () {
   var o = '';
   p.forEach(function (v, i) {
     var x = 15 + i * 197;
-    o += box(x, 25, 182, 90, i === 1 ? '#16324a' : '#1f2836', i === 1 ? '#37d68f' : '#4f7cff');
-    o += tx(x + 91, 58, v[0], 18, 800, i === 1 ? '#37d68f' : '#7cc6ff');
-    o += tx(x + 91, 85, v[1], 13, 700, '#9fb3cc');
+    o += box(x, 25, 182, 90, i === 1 ? '#e6f6ee' : '#f3f6fc', i === 1 ? '#1e9e6f' : '#4f7cff');
+    o += tx(x + 91, 58, v[0], 18, 800, i === 1 ? '#1e9e6f' : '#1d6fd6');
+    o += tx(x + 91, 85, v[1], 13, 700, '#4b5263');
   });
-  o += tx(400, 143, '이 연습소는 <tspan fill="#37d68f">계산작업(함수)</tspan> 을 가장 깊이 다룬다', 16, 700);
+  o += tx(400, 143, '이 연습소는 <tspan fill="#1e9e6f">계산작업(함수)</tspan> 을 가장 깊이 다룬다', 16, 700);
   return S(800, 155, o, '실기는 네 갈래로 나온다 — 70점 이상이면 합격');
 };
 
@@ -90,18 +90,18 @@ FIG.ref = function () {
 
 FIG.adv = function () {
   var o = '';
-  o += box(25, 20, 340, 120, '#16324a', '#37d68f');
-  o += tx(195, 45, '같은 행 = 그리고(AND)', 16, 800, '#37d68f');
-  o += tx(195, 75, '부서       실적', 15, 700, '#9fb3cc');
+  o += box(25, 20, 340, 120, '#e6f6ee', '#1e9e6f');
+  o += tx(195, 45, '같은 행 = 그리고(AND)', 16, 800, '#1e9e6f');
+  o += tx(195, 75, '부서       실적', 15, 700, '#4b5263');
   o += tx(195, 100, '영업부    &gt;=300', 17, 800);
-  o += tx(195, 128, '둘 다 맞아야 뽑힌다', 14, 700, '#9fb3cc');
-  o += box(435, 20, 340, 120, '#2a1a1e', '#ffb3bd');
-  o += tx(605, 45, '다른 행 = 또는(OR)', 16, 800, '#ffb3bd');
-  o += tx(605, 72, '부서       실적', 15, 700, '#9fb3cc');
+  o += tx(195, 128, '둘 다 맞아야 뽑힌다', 14, 700, '#4b5263');
+  o += box(435, 20, 340, 120, '#fdecef', '#c0304a');
+  o += tx(605, 45, '다른 행 = 또는(OR)', 16, 800, '#c0304a');
+  o += tx(605, 72, '부서       실적', 15, 700, '#4b5263');
   o += tx(605, 95, '영업부', 17, 800);
   o += tx(605, 118, '              &gt;=300', 17, 800);
-  o += tx(605, 138, '하나만 맞아도 뽑힌다', 14, 700, '#9fb3cc');
-  return S(800, 150, o, '조건 범위 첫 줄은 원본 <tspan fill="#ffd166">필드 이름과 글자까지 똑같이</tspan>');
+  o += tx(605, 138, '하나만 맞아도 뽑힌다', 14, 700, '#4b5263');
+  return S(800, 150, o, '조건 범위 첫 줄은 원본 <tspan fill="#b7791f">필드 이름과 글자까지 똑같이</tspan>');
 };
 
 FIG.fmt = function () {
@@ -118,17 +118,17 @@ FIG.fmt = function () {
 FIG.iffig = function () {
   var o = '';
   o += box(300, 15, 200, 46);
-  o += tx(400, 44, 'D2 &gt;= 160 ?', 17, 800, '#ffd166');
-  o += '<line x1="350" y1="61" x2="180" y2="95" stroke="#37d68f" stroke-width="2.5"/>';
-  o += '<line x1="450" y1="61" x2="620" y2="95" stroke="#ff8ba0" stroke-width="2.5"/>';
-  o += box(80, 95, 200, 46, '#16324a', '#37d68f');
-  o += tx(180, 124, '"합격"', 17, 800, '#37d68f');
-  o += box(520, 95, 200, 46, '#2a1a1e', '#ffb3bd');
-  o += tx(620, 124, '"불합격"', 17, 800, '#ffb3bd');
-  o += tx(180, 82, '참(TRUE)', 13, 700, '#9fb3cc');
-  o += tx(620, 82, '거짓(FALSE)', 13, 700, '#9fb3cc');
+  o += tx(400, 44, 'D2 &gt;= 160 ?', 17, 800, '#b7791f');
+  o += '<line x1="350" y1="61" x2="180" y2="95" stroke="#1e9e6f" stroke-width="2.5"/>';
+  o += '<line x1="450" y1="61" x2="620" y2="95" stroke="#e0405a" stroke-width="2.5"/>';
+  o += box(80, 95, 200, 46, '#e6f6ee', '#1e9e6f');
+  o += tx(180, 124, '"합격"', 17, 800, '#1e9e6f');
+  o += box(520, 95, 200, 46, '#fdecef', '#c0304a');
+  o += tx(620, 124, '"불합격"', 17, 800, '#c0304a');
+  o += tx(180, 82, '참(TRUE)', 13, 700, '#4b5263');
+  o += tx(620, 82, '거짓(FALSE)', 13, 700, '#4b5263');
   o += tx(400, 168, '=IF( 조건 , 참일 때 , 거짓일 때 )', 19, 800);
-  return S(800, 180, o, '문자는 반드시 <tspan fill="#ffd166">"큰따옴표"</tspan> 로 감싼다');
+  return S(800, 180, o, '문자는 반드시 <tspan fill="#b7791f">"큰따옴표"</tspan> 로 감싼다');
 };
 
 FIG.count = function () {
@@ -174,35 +174,35 @@ FIG.text = function () {
 
 FIG.vlookup = function () {
   var o = '';
-  o += box(30, 20, 300, 130, '#1f2836');
-  o += tx(180, 45, '찾을 범위 $A$2:$C$9', 15, 800, '#7cc6ff');
-  o += tx(80, 75, '1열', 14, 700, '#ffd166');
-  o += tx(180, 75, '2열', 14, 700, '#9fb3cc');
-  o += tx(280, 75, '3열', 14, 700, '#37d68f');
+  o += box(30, 20, 300, 130, '#f3f6fc');
+  o += tx(180, 45, '찾을 범위 $A$2:$C$9', 15, 800, '#1d6fd6');
+  o += tx(80, 75, '1열', 14, 700, '#b7791f');
+  o += tx(180, 75, '2열', 14, 700, '#4b5263');
+  o += tx(280, 75, '3열', 14, 700, '#1e9e6f');
   o += tx(80, 105, '코드', 15, 700);
   o += tx(180, 105, '이름', 15, 700);
   o += tx(280, 105, '단가', 15, 700);
-  o += tx(180, 137, '↑ 여기서 찾는다', 13, 700, '#ffd166');
+  o += tx(180, 137, '↑ 여기서 찾는다', 13, 700, '#b7791f');
   o += tx(570, 60, '=VLOOKUP( 찾을값 , 범위 , 3 , 0 )', 18, 800);
-  o += tx(570, 92, '3 = 범위 안에서 <tspan fill="#37d68f">세 번째 열</tspan>', 15, 700, '#9fb3cc');
-  o += tx(570, 120, '0 = <tspan fill="#ffd166">정확히 일치</tspan> · 1 = 근사값', 15, 700, '#9fb3cc');
-  return S(800, 155, o, '열 번호는 시트가 아니라 <tspan fill="#37d68f">범위 안에서</tspan> 센다');
+  o += tx(570, 92, '3 = 범위 안에서 <tspan fill="#1e9e6f">세 번째 열</tspan>', 15, 700, '#4b5263');
+  o += tx(570, 120, '0 = <tspan fill="#b7791f">정확히 일치</tspan> · 1 = 근사값', 15, 700, '#4b5263');
+  return S(800, 155, o, '열 번호는 시트가 아니라 <tspan fill="#1e9e6f">범위 안에서</tspan> 센다');
 };
 
 FIG.dfunc = function () {
   var o = '';
-  o += box(30, 15, 330, 55, '#1f2836');
-  o += tx(195, 40, '① 목록 전체 (머리글 포함)', 15, 800, '#7cc6ff');
-  o += tx(195, 60, 'A1:D10', 14, 700, '#9fb3cc');
-  o += box(400, 15, 170, 55, '#16324a', '#37d68f');
-  o += tx(485, 40, '② 계산할 필드', 15, 800, '#37d68f');
-  o += tx(485, 60, '"수확량" 또는 D1', 13, 700, '#9fb3cc');
-  o += box(610, 15, 170, 55, '#2a1a1e', '#ffb3bd');
-  o += tx(695, 40, '③ 조건 범위', 15, 800, '#ffb3bd');
-  o += tx(695, 60, 'F1:G2', 13, 700, '#9fb3cc');
+  o += box(30, 15, 330, 55, '#f3f6fc');
+  o += tx(195, 40, '① 목록 전체 (머리글 포함)', 15, 800, '#1d6fd6');
+  o += tx(195, 60, 'A1:D10', 14, 700, '#4b5263');
+  o += box(400, 15, 170, 55, '#e6f6ee', '#1e9e6f');
+  o += tx(485, 40, '② 계산할 필드', 15, 800, '#1e9e6f');
+  o += tx(485, 60, '"수확량" 또는 D1', 13, 700, '#4b5263');
+  o += box(610, 15, 170, 55, '#fdecef', '#c0304a');
+  o += tx(695, 40, '③ 조건 범위', 15, 800, '#c0304a');
+  o += tx(695, 60, 'F1:G2', 13, 700, '#4b5263');
   o += tx(400, 105, '=DSUM( ① , ② , ③ )', 20, 800);
-  o += tx(400, 133, 'DAVERAGE · DCOUNT · DMAX · DMIN 도 형식이 같다', 15, 700, '#9fb3cc');
-  return S(800, 145, o, '조건 범위는 고급 필터와 <tspan fill="#ffd166">같은 방식</tspan>으로 만든다');
+  o += tx(400, 133, 'DAVERAGE · DCOUNT · DMAX · DMIN 도 형식이 같다', 15, 700, '#4b5263');
+  return S(800, 145, o, '조건 범위는 고급 필터와 <tspan fill="#b7791f">같은 방식</tspan>으로 만든다');
 };
 
 FIG.date = function () {
@@ -220,21 +220,21 @@ FIG.subtotal = function () {
   var o = '';
   ['① 그룹 기준으로 정렬', '② [데이터]-[개요]-[부분합]', '③ 그룹화할 항목 · 사용할 함수 · 계산 항목',
    '④ 두 번째 부분합은 [새로운 값으로 대치] 끄기'].forEach(function (s, i) {
-    o += box(20, 15 + i * 42, 760, 34, i === 0 ? '#16324a' : '#1f2836', i === 0 ? '#37d68f' : '#4f7cff');
+    o += box(20, 15 + i * 42, 760, 34, i === 0 ? '#e6f6ee' : '#f3f6fc', i === 0 ? '#1e9e6f' : '#4f7cff');
     o += tx(400, 38 + i * 42, s, 16, 700);
   });
-  return S(800, 190, o, '①을 건너뛰면 같은 그룹이 흩어져 부분합이 <tspan fill="#ff8ba0">여러 번</tspan> 나온다');
+  return S(800, 190, o, '①을 건너뛰면 같은 그룹이 흩어져 부분합이 <tspan fill="#e0405a">여러 번</tspan> 나온다');
 };
 
 FIG.pivot = function () {
   var o = '';
-  var a = [['필터', '#4f7cff'], ['열', '#7cc6ff'], ['행', '#37d68f'], ['값', '#ffd166']];
+  var a = [['필터', '#4f7cff'], ['열', '#1d6fd6'], ['행', '#1e9e6f'], ['값', '#b7791f']];
   a.forEach(function (v, i) {
     var x = 30 + i * 195;
-    o += box(x, 25, 175, 70, '#1f2836', v[1]);
+    o += box(x, 25, 175, 70, '#f3f6fc', v[1]);
     o += tx(x + 87, 68, v[0], 22, 800, v[1]);
   });
-  o += tx(400, 125, '원본이 바뀌면 <tspan fill="#ffd166">[새로 고침]</tspan> 을 눌러야 반영된다', 16, 700);
+  o += tx(400, 125, '원본이 바뀌면 <tspan fill="#b7791f">[새로 고침]</tspan> 을 눌러야 반영된다', 16, 700);
   return S(800, 140, o, '어느 영역에 무엇을 끌어다 놓는지가 문제로 나온다');
 };
 
