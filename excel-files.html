@@ -8,7 +8,7 @@
   :root{
     --bg:#f6f7fb; --card:#ffffff; --card2:#f3f5fa; --line:#e8ebf2;
     --tx:#2b2f3a; --tx2:#5f667a; --pri:#4a7dff; --pri2:#3361e0;
-    --ok:#1e9e6f; --gold:#f0a800; --sh:0 4px 0 #e8ebf2;
+    --ok:#1e9e6f; --gold:#f0a800;--goldtx:#a86f00; --sh:0 4px 0 #e8ebf2;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,'Malgun Gothic',sans-serif;
@@ -25,11 +25,11 @@
   .steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
   .step{flex:1;min-width:158px;background:var(--card2);border:1px solid var(--line);
     border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.6;color:var(--tx2)}
-  .step b{display:block;color:var(--gold);font-size:13px;margin-bottom:4px}
+  .step b{display:block;color:var(--goldtx);font-size:13px;margin-bottom:4px}
   .how{margin-top:14px;background:rgba(30,158,111,.10);border:1px solid rgba(30,158,111,.35);
     border-radius:12px;padding:14px 16px;font-size:13.5px;line-height:1.85;color:var(--tx2)}
   .how b{color:var(--tx)}
-  .how code{background:#f3f5fa;border-radius:5px;padding:1px 6px;color:var(--gold);font-size:12.5px}
+  .how code{background:#f3f5fa;border-radius:5px;padding:1px 6px;color:var(--goldtx);font-size:12.5px}
   .fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;
     padding:18px 20px;margin-bottom:14px;box-shadow:var(--sh)}
   .fcard h3{font-size:17px;margin:0 0 8px;font-weight:800}
@@ -38,7 +38,7 @@
   .tag-b{background:rgba(255,178,32,.2);color:#b7791f}
   .tag-a{background:rgba(30,158,111,.2);color:#0f9f7a}
   .tag-c{background:rgba(157,107,255,.22);color:#7c3aed}
-  .tag-t{background:rgba(255,210,63,.2);color:var(--gold)}
+  .tag-t{background:rgba(255,210,63,.2);color:var(--goldtx)}
   .fdesc{font-size:14px;color:var(--tx2);line-height:1.7;margin-bottom:10px}
   .sheets{font-size:12px;color:var(--tx2);background:var(--card2);border-radius:9px;
     padding:8px 12px;margin-bottom:6px;font-family:'Consolas',monospace}
@@ -53,7 +53,7 @@
   .note{font-size:13px;color:var(--tx2);line-height:1.85;background:var(--card2);border-radius:12px;
     padding:14px 16px;margin-top:14px;border-left:4px solid var(--ok)}
   .note b{color:var(--tx)}
-  .note code{background:#f3f5fa;border-radius:5px;padding:1px 6px;color:var(--gold);font-size:12.5px}
+  .note code{background:#f3f5fa;border-radius:5px;padding:1px 6px;color:var(--goldtx);font-size:12.5px}
   .back{display:inline-block;margin-bottom:14px;color:var(--tx2);text-decoration:none;font-size:14px;
     background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:9px 14px}
   .back:hover{color:var(--tx);border-color:var(--pri)}
