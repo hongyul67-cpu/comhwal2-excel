@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자재 입출고표에 계산식 입력하기 | 컴활 2급</title>
+<style>
+:root{--green:#146342;--ink:#193627;--edge:#bdcec1;--pale:#eff6f1}
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:var(--ink);font:16px/1.6 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:1rem}
+header,section{margin:0 0 1rem;padding:clamp(1rem,3vw,1.8rem);background:white;border:1px solid var(--edge);border-radius:12px}h1,h2,h3,p{margin:.25em 0 .55em}h1{font-size:clamp(1.6rem,5vw,2.5rem)}h2{font-size:1.4rem}a{color:var(--green)}nav,.buttons,.identity{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+nav a,button,.download{display:inline-block;font:inherit;font-weight:650;border:1px solid var(--green);border-radius:6px;background:white;color:var(--green);padding:.45rem .8rem;cursor:pointer;text-decoration:none}button:disabled{opacity:.5;cursor:default}.download,button.primary{background:var(--green);color:white}
+.slide{background:var(--pale);border-left:5px solid var(--green);padding:1rem;margin:.7rem 0;font-size:clamp(1.05rem,2vw,1.3rem)}.slide p{max-width:56ch}code{font:1em ui-monospace,monospace;background:#eef3f0;padding:0 .18em}th,td{padding:.4em;border:1px solid var(--edge);text-align:left}th{background:var(--pale)}table{width:100%;border-collapse:collapse;margin:.5em 0}
+fieldset{min-width:0;margin:.8em 0;border:1px solid var(--edge);border-radius:6px}legend,label{font-weight:650}label{display:block;margin:.5em 0}input,textarea{display:block;width:100%;max-width:100%;font:inherit;color:inherit;border:1px solid #829689;border-radius:5px;padding:.35em}.identity label{flex:1 1 120px}textarea{min-height:4.3rem}ol{padding-left:1.35em}li{margin:.5em 0}.line{border-bottom:1px solid #a8b8a8;min-height:1.8em}.paper{display:none}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9d5700;outline-offset:2px}
+@page{size:A4 portrait;margin:14mm}@media print{body,main,#worksheet{margin:0;padding:0;border:0;max-width:none;background:white;color:black}main>:not(#worksheet),.screen{display:none!important}.paper{display:block}body{font:11pt/1.5 sans-serif}.line{min-height:12mm}td{height:13mm}h2{font-size:18pt}li{margin:2mm 0}th,td{border-color:#777}}
+</style></head>
+<body><main>
+<header><a href="excel-files.html">컴활 2급 엑셀 예제</a><h1>자재 입출고표에 계산식 입력하기</h1>
+<p>컴활 2급 3~5차시. 자재 입출고 전표 40건의 거래금액을 계산하고, 수량 정정이 합계에 반영되는지 확인합니다.</p>
+<nav aria-label="수업 자료"><a href="#slides">설명 슬라이드</a><a href="#worksheet">인쇄 학습지</a><a href="#assignment">파일 과제</a></nav></header>
+<section id="slides"><h2>설명 슬라이드</h2>
+<article class="slide"><h3 id="slide-title"></h3><p id="slide-body"></p><p id="question"></p></article>
+<div class="buttons"><button id="prev">이전 장</button><span id="position" role="status"></span><button id="next">다음 장</button></div></section>
+<section id="worksheet"><h2>자재 입출고 계산 학습지</h2>
+<p class="paper">반 __________　번호 ______　이름 ______________</p>
+<p>엑셀의 ‘자재입출고’ 시트를 엽니다. 이번 합계에는 입고와 출고 전표의 거래금액을 모두 양수로 더합니다.</p>
+<ol>
+<li><b>3차시 · 전표 한 줄 계산.</b> 수량(F열)과 단가(G열)를 참조해 금액(H4)을 계산합니다. 43행까지 수식을 채우고 마지막 전표의 수식을 확인하세요.</li>
+<li><b>4차시 · 40건 합계.</b> G44에 ‘거래금액 합계’를 쓰고 H44에 금액 열을 합산하는 수식을 입력하세요. 첫 행·마지막 행을 짚어 봅니다.</li>
+<li><b>5차시 · 수량 정정.</b> 먼저 변경 전 금액과 합계를 기록하세요. 첫 전표 IN-2601의 수량(F4)을 25에서 28로 고친 뒤, 두 결과를 다시 기록하세요.</li>
+</ol>
+<table><caption>실습 기록 (금액 단위는 원)</caption><thead><tr><th scope="col">엑셀에서 확인할 칸</th><th scope="col">입력된 수식</th></tr></thead><tbody><tr><td>마지막 전표 H43</td><td></td></tr><tr><td>합계 H44</td><td></td></tr></tbody></table>
+<table><thead><tr><th>기록 시점</th><th>금액 H4</th><th>합계 H44</th></tr></thead><tbody><tr><td>수량 정정 전</td><td></td><td></td></tr><tr><td>수량 정정 후</td><td></td><td></td></tr></tbody></table>
+<p>합계가 얼마나 변했나요? 바뀐 수량과 단가로 그 차이를 검산하세요.</p><div class="line"></div>
+<button class="screen" id="printSheet">빈 학습지 A4 인쇄</button></section>
+<section id="assignment"><h2>파일 과제</h2><p>예제를 내려받아 ‘자재입출고’ 시트에서 위 세 작업을 마치고 <b>반_번호_이름_입출고_v3.xlsx</b>처럼 새 이름으로 저장하세요. 완성한 엑셀과 아래 활동기록 두 파일을 선생님이 안내한 곳에 함께 냅니다.</p>
+<a class="download" href="files/g2-02-basic-inventory.xlsx" download="2급_02_기본작업_자재입출고_v2.xlsx">자재 입출고 엑셀 예제 내려받기</a>
+<form id="record"><fieldset><legend>제출할 엑셀과 학생 정보</legend><div class="identity"><label>반<input name="cls" required maxlength="40"></label><label>번호<input name="num" required maxlength="20"></label><label>이름<input name="name" required maxlength="40"></label></div>
+<label>완성한 엑셀 파일 선택<input name="workbook" type="file" accept=".xlsx" required></label><p>여기서 고른 파일명만 활동기록에 남습니다. 엑셀 파일도 직접 전달하세요.</p></fieldset>
+<fieldset><legend>엑셀 수식 입력줄에서 옮겨 쓰기</legend>
+<label>마지막 전표 H43의 수식<input name="last" required maxlength="200"></label>
+<label>40건의 합계를 낸 H44의 수식<input name="sum" required maxlength="200"></label></fieldset>
+<fieldset><legend>수량을 정정하기 전과 후</legend>
+<div class="identity"><label>변경 전 H4 금액 (원)<input type="number" step="1" name="beforeRow" required></label><label>변경 전 H44 합계 (원)<input type="number" step="1" name="beforeTotal" required></label></div>
+<div class="identity"><label>변경 후 H4 금액 (원)<input type="number" step="1" name="afterRow" required></label><label>변경 후 H44 합계 (원)<input type="number" step="1" name="afterTotal" required></label></div>
+<label>합계의 차이와 검산 근거<textarea name="reason" required maxlength="700"></textarea></label></fieldset>
+<button class="primary" type="submit">활동기록 내려받기</button><p role="status" id="notice"></p></form></section>
+</main><script>
+'use strict';
+const slides=[
+ ['3차시 · 거래금액은 무엇을 곱할까?', '예를 들어 패킹 6개의 단가가 500원이면 한 전표의 금액은 3,000원입니다. 엑셀에서는 수량과 단가가 적힌 셀을 참조하면 입력값이 바뀔 때 결과도 달라집니다.', '발문　수량이 두 배가 되면 같은 전표의 거래금액은 어떻게 될까요?'],
+ ['3차시 · 다음 전표로 수식 채우기', '다른 표에서 C8이 수량, D8이 단가라면 =C8*D8로 계산합니다. 한 줄 아래로 채우면 =C9*D9가 됩니다. 수식 입력줄에서 두 주소의 행 번호를 확인하세요.', '활동　실습 파일에서 첫 전표와 마지막 전표에 들어 있는 열과 행을 짚으세요.'],
+ ['4차시 · 마지막 거래까지 합산하기', '합계를 낼 때는 첫 금액 셀부터 마지막 금액 셀까지 지정합니다. 예를 들어 세 거래가 E8~E10에 있으면 =SUM(E8:E10)으로 합산합니다.', '발문　합계 셀까지 범위에 넣으면 어떤 문제가 생길까요? 실습 파일에는 전표가 몇 행까지 있는지 확인하세요.'],
+ ['5차시 · 전표를 고친 뒤 검산하기', '정정 전 금액과 합계를 먼저 적으세요. 수량 한 칸을 고친 뒤, 늘어난 수량에 단가를 곱한 값과 전체 합계의 증가분을 비교합니다.', '활동　실습 파일을 다시 열어 변경 후 금액과 수식이 남았는지 확인하세요.']
+];
+let page=0;
+function showSlide(){
+ const [title,body,question]=slides[page];
+ document.getElementById('slide-title').textContent=title;
+ document.getElementById('slide-body').textContent=body;
+ document.getElementById('question').textContent=question;
+ document.getElementById('position').textContent=(page+1)+' / '+slides.length;
+ document.getElementById('prev').disabled=page===0;
+ document.getElementById('next').disabled=page===slides.length-1;
+}
+document.getElementById('prev').onclick=()=>{page--;showSlide()};
+document.getElementById('next').onclick=()=>{page++;showSlide()};
+document.getElementById('printSheet').onclick=()=>window.print();
+showSlide();
+const form=document.getElementById('record');
+const workbook=form.elements.workbook;
+workbook.onchange=()=>workbook.setCustomValidity(workbook.files.length&&!/\.xlsx$/i.test(workbook.files[0].name)?'완성한 .xlsx 파일을 선택하세요.':'');
+let lastAnswer='',submissionId='';
+form.addEventListener('submit',event=>{
+ event.preventDefault();
+ for(const el of form.querySelectorAll('input:not([type=file]),textarea')){
+   if(!el.value.trim()){el.value='';el.reportValidity();return}
+ }
+ const data=new FormData(form);
+ const value=key=>String(data.get(key)).trim();
+ const file=workbook.files[0];
+ const answers=['함께 제출한 엑셀 파일명 · '+file.name,'H43 마지막 전표 수식 · '+value('last'),'H44 합계 수식 · '+value('sum'),
+   'F4 정정 전(25개) · H4 '+value('beforeRow')+'원 / H44 '+value('beforeTotal')+'원',
+   'F4 정정 후(28개) · H4 '+value('afterRow')+'원 / H44 '+value('afterTotal')+'원','차이와 검산 · '+value('reason')];
+ const record={type:'practice-answer-v1',tool:'inventory',cls:value('cls'),num:value('num'),name:value('name'),task:'입출고 전표 40건 계산과 수량 정정 검산',answers};
+ const content=JSON.stringify([record,file.size,file.lastModified]);
+ if(content!==lastAnswer){submissionId=crypto.randomUUID();lastAnswer=content}
+ record.id=submissionId;
+ const url=URL.createObjectURL(new Blob([JSON.stringify(record,null,2)],{type:'application/json'}));
+ const link=document.createElement('a');link.href=url;link.download=['입출고',record.cls,record.num,record.name].join('_').replace(/[^가-힣a-zA-Z0-9_-]/g,'_')+'.json';link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+ document.getElementById('notice').textContent='활동기록을 만들었습니다. '+file.name+' 파일과 함께 전달하세요.';
+});
+</script></body></html>
