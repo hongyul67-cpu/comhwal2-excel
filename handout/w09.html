@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9주 유인물 · 수량을 고치기 전과 후를 검산하기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style><style>.hd td.hd-blank{height:8.5mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=9#slides">9주 수업 슬라이드</a><a href="../files/week/w09-start_v1.xlsx" download="컴활2급_09주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w9">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=9#practice">확인 연습</a><a href="m2-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 9주(17~18차시) · 유인물 · 모듈 2 「자재 입출고표에 계산식 입력하기」</p>
+<h1>수량을 고치기 전과 후를 검산하기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 9주 두 장 「전표를 고친 뒤 검산하기」 · <b>9주 시작 파일</b> · 과제 엑셀은 <b>입출고 파일</b><br><b>지난주에서 받는 값</b> 8주 7번 — H44의 합계. 고치기 <b>전</b> 값이 있어야 비교할 수 있습니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 값이 바뀌는 차례와 R-18 자재 구매표(D4~D7은 곱셈 수식, D8은 =SUM(D4:D7))</p>
+<figure style="width:172mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 700 60" role="img" aria-label="수량 칸을 고치면 행 금액과 합계가 차례로 바뀌고 변화량으로 확인한다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="10" y="8" width="140" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="80" y="27" text-anchor="middle" fill="#111" font-weight="700">수량 칸</text>
+<text x="80" y="45" text-anchor="middle" fill="#111">직접 고침</text>
+<path d="M154 31L186 31" stroke="#111" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+<rect x="190" y="8" width="140" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="260" y="27" text-anchor="middle" fill="#111" font-weight="700">행 금액</text>
+<text x="260" y="45" text-anchor="middle" fill="#111">수량 × 단가</text>
+<path d="M334 31L366 31" stroke="#111" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+<rect x="370" y="8" width="140" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.6"/>
+<text x="440" y="27" text-anchor="middle" fill="#111" font-weight="700">합계</text>
+<text x="440" y="45" text-anchor="middle" fill="#111">SUM</text>
+<path d="M514 31L546 31" stroke="#111" stroke-width="1.8" fill="none" marker-end="url(#a)"/>
+<rect x="550" y="8" width="140" height="46" rx="4" fill="#f1f4f8" stroke="#333" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="620" y="27" text-anchor="middle" fill="#111" font-weight="700">변화량</text>
+<text x="620" y="45" text-anchor="middle" fill="#111">늘어난 수량 × 단가</text></svg></figure><figure style="width:117mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 476 143" role="img" aria-label="합계까지 구한 R-18 자재 구매표" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="150" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="109" y="16" text-anchor="middle" fill="#111">A</text>
+<rect x="184" y="1" width="70" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="219" y="16" text-anchor="middle" fill="#111">B</text>
+<rect x="254" y="1" width="100" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="304" y="16" text-anchor="middle" fill="#111">C</text>
+<rect x="354" y="1" width="120" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="414" y="16" text-anchor="middle" fill="#111">D</text>
+<rect x="1" y="21" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="36" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="21" width="150" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="109" y="36" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="184" y="21" width="70" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="219" y="36" text-anchor="middle" fill="#111" font-weight="700">수량</text>
+<rect x="254" y="21" width="100" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="304" y="36" text-anchor="middle" fill="#111" font-weight="700">단가(원)</text>
+<rect x="354" y="21" width="120" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="414" y="36" text-anchor="middle" fill="#111" font-weight="700">금액(원)</text>
+<rect x="1" y="41" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="56" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="41" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="56" text-anchor="start" fill="#111">강판 SS275 t6</text>
+<rect x="184" y="41" width="70" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="56" text-anchor="end" fill="#111">10</text>
+<rect x="254" y="41" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="56" text-anchor="end" fill="#111">18,000</text>
+<rect x="354" y="41" width="120" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="56" text-anchor="end" fill="#111">180,000</text>
+<rect x="1" y="61" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="76" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="61" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="76" text-anchor="start" fill="#111">베어링 6204</text>
+<rect x="184" y="61" width="70" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="76" text-anchor="end" fill="#111">12</text>
+<rect x="254" y="61" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="76" text-anchor="end" fill="#111">3,200</text>
+<rect x="354" y="61" width="120" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="76" text-anchor="end" fill="#111">38,400</text>
+<rect x="1" y="81" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="96" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="81" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="96" text-anchor="start" fill="#111">육각 볼트 M10</text>
+<rect x="184" y="81" width="70" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="96" text-anchor="end" fill="#111">30</text>
+<rect x="254" y="81" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="96" text-anchor="end" fill="#111">150</text>
+<rect x="354" y="81" width="120" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="96" text-anchor="end" fill="#111">4,500</text>
+<rect x="1" y="101" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="116" text-anchor="middle" fill="#111">7</text>
+<rect x="34" y="101" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="116" text-anchor="start" fill="#111">스프링 와셔</text>
+<rect x="184" y="101" width="70" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="116" text-anchor="end" fill="#111">30</text>
+<rect x="254" y="101" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="116" text-anchor="end" fill="#111">40</text>
+<rect x="354" y="101" width="120" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="116" text-anchor="end" fill="#111">1,200</text>
+<rect x="1" y="121" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="136" text-anchor="middle" fill="#111">8</text>
+<rect x="34" y="121" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="184" y="121" width="70" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="254" y="121" width="100" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="304" y="136" text-anchor="middle" fill="#111" font-weight="700">합계</text>
+<rect x="354" y="121" width="120" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="136" text-anchor="end" fill="#111">224,100</text>
+</svg></figure></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>합계의 변화량 = (고친 수량 − (　　　　　)) × (　　　　) <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>고친 내용과 합계의 변화를 이으세요. ㉠ 2,000원 늘어남　㉡ 1,500원 줄어듦 <em class="hd-kind">짝짓기</em></h2>
+<p>단가 500원, 수량 10 → 14　(　　　)　　　　단가 500원, 수량 8 → 5　(　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>위 표에서 육각 볼트의 수량(B6)을 고치면 저절로 바뀌는 칸 <b>두 개</b>에 ○ 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — 패킹의 단가는 500원, 수량을 6개에서 9개로 정정합니다. <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>늘어난 수량 9 − 6 = 3개 → 3 × 500 = <b>1,500원 늘어남</b> → 합계가 20,000원이었다면 <b>21,500원</b></p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>육각 볼트의 수량을 30에서 40으로 정정합니다. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">늘어난 수량</th><th class="c">변화량(원)</th><th class="c">고친 뒤 합계(원)</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>처음 표로 돌아가 베어링의 수량을 12에서 10으로 정정합니다. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">줄어든 수량</th><th class="c">변화량(원)</th><th class="c">고친 뒤 합계(원)</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 엑셀의 F4를 25에서 28로 고칩니다. <b>고치기 전에</b> 변화량을 먼저 예측하세요. <em class="hd-kind">혼자 풀기</em></h2>
+<p>예측한 변화량　(　　　　　) × (　　　　　　) = (　　　　　　　　)원</p><table><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup><thead><tr><th class="c"></th><th class="c">H4 금액(원)</th><th class="c">H44 합계(원)</th></tr></thead><tbody><tr><th class="c">고치기 전</th><td class="hd-blank"></td><td class="hd-blank"></td></tr><tr><th class="c">고친 뒤</th><td class="hd-blank"></td><td class="hd-blank"></td></tr><tr><th class="c">차이</th><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>F4를 고쳤는데 H44가 그대로입니다. H4를 눌러 무엇을 확인할까요? <em class="hd-kind">확인</em></h2>
+<div class="hd-lines"><i></i></div></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번은 「변경 전·후 H4와 H44」 네 칸과 「합계의 차이와 검산 근거」에 씁니다.</p>
+<p><b>다음 주(10주)</b> 저장한 파일을 다시 열어 수식이 남았는지 보고 두 파일을 제출합니다.</p></footer>
+</article>
+</body></html>

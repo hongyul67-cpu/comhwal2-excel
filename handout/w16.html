@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16주 유인물 · 새 줄을 넣고 범위의 끝 행 늘리기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style><style>.hd td.hd-blank{height:14mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2-excel/chart-check.html?w=16#slides">16주 수업 슬라이드</a><a href="../files/week/w16-start_v1.xlsx" download="컴활2급_16주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w16">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/chart-check.html?w=16#practice">확인 연습</a><a href="m3-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/chart-check.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 16주(31~32차시) · 유인물 · 모듈 3 「조건 변경 후 표와 차트 점검하기」</p>
+<h1>새 줄을 넣고 범위의 끝 행 늘리기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 16주 두 장 「새 줄을 넣으면 범위 끝을 확인한다」 · <b>16주 시작 파일</b> · 과제 <b>입고 엑셀</b><br><b>지난주에서 받는 값</b> 14주 7번 — 정정한 뒤의 전체 합계. 새 줄을 넣기 <b>전</b> 값이 됩니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 생산일보 9행에 3월 15일 기록(수업용으로 보탠 하루)을 넣은 화면 · 합계 수식은 표 오른쪽</p>
+<figure style="width:144mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 588 170" role="img" aria-label="생산일보 아래에 3/15 한 줄을 더한 화면. 오른쪽에 합계 수식이 있다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="80" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="74" y="16" text-anchor="middle" fill="#111">A</text>
+<rect x="114" y="1" width="96" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="162" y="16" text-anchor="middle" fill="#111">B</text>
+<rect x="210" y="1" width="96" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="258" y="16" text-anchor="middle" fill="#111">C</text>
+<rect x="306" y="1" width="120" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="366" y="16" text-anchor="middle" fill="#111">E</text>
+<rect x="426" y="1" width="160" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="506" y="16" text-anchor="middle" fill="#111">F</text>
+<rect x="1" y="21" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="36.5" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="21" width="80" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="74" y="36.5" text-anchor="middle" fill="#111" font-weight="700">날짜</text>
+<rect x="114" y="21" width="96" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="162" y="36.5" text-anchor="middle" fill="#111" font-weight="700">생산(개)</text>
+<rect x="210" y="21" width="96" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="258" y="36.5" text-anchor="middle" fill="#111" font-weight="700">불량(개)</text>
+<rect x="306" y="21" width="120" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="366" y="36.5" text-anchor="middle" fill="#111" font-weight="700">집계</text>
+<rect x="426" y="21" width="160" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="506" y="36.5" text-anchor="middle" fill="#111" font-weight="700">수식</text>
+<rect x="1" y="42" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="57.5" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="42" width="80" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="74" y="57.5" text-anchor="middle" fill="#111">3/8</text>
+<rect x="114" y="42" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="204" y="57.5" text-anchor="end" fill="#111">934</text>
+<rect x="210" y="42" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="300" y="57.5" text-anchor="end" fill="#111">6</text>
+<rect x="306" y="42" width="120" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="312" y="57.5" text-anchor="start" fill="#111">생산 합계</text>
+<rect x="426" y="42" width="160" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="432" y="57.5" text-anchor="start" fill="#111">=SUM(B4:B8)</text>
+<rect x="1" y="63" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="78.5" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="63" width="80" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="74" y="78.5" text-anchor="middle" fill="#111">3/9</text>
+<rect x="114" y="63" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="204" y="78.5" text-anchor="end" fill="#111">942</text>
+<rect x="210" y="63" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="300" y="78.5" text-anchor="end" fill="#111">5</text>
+<rect x="306" y="63" width="120" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="312" y="78.5" text-anchor="start" fill="#111">불량 합계</text>
+<rect x="426" y="63" width="160" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="432" y="78.5" text-anchor="start" fill="#111">=SUM(C4:C8)</text>
+<rect x="1" y="84" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="99.5" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="84" width="80" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="74" y="99.5" text-anchor="middle" fill="#111">3/10</text>
+<rect x="114" y="84" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="204" y="99.5" text-anchor="end" fill="#111">920</text>
+<rect x="210" y="84" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="300" y="99.5" text-anchor="end" fill="#111">9</text>
+<rect x="306" y="84" width="120" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="426" y="84" width="160" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="105" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="120.5" text-anchor="middle" fill="#111">7</text>
+<rect x="34" y="105" width="80" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="74" y="120.5" text-anchor="middle" fill="#111">3/11</text>
+<rect x="114" y="105" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="204" y="120.5" text-anchor="end" fill="#111">924</text>
+<rect x="210" y="105" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="300" y="120.5" text-anchor="end" fill="#111">8</text>
+<rect x="306" y="105" width="120" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="426" y="105" width="160" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="126" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="141.5" text-anchor="middle" fill="#111">8</text>
+<rect x="34" y="126" width="80" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="74" y="141.5" text-anchor="middle" fill="#111">3/12</text>
+<rect x="114" y="126" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="204" y="141.5" text-anchor="end" fill="#111">880</text>
+<rect x="210" y="126" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="300" y="141.5" text-anchor="end" fill="#111">3</text>
+<rect x="306" y="126" width="120" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="426" y="126" width="160" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="147" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="162.5" text-anchor="middle" fill="#111">9</text>
+<rect x="34" y="147" width="80" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="74" y="162.5" text-anchor="middle" fill="#111">3/15</text>
+<rect x="114" y="147" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="204" y="162.5" text-anchor="end" fill="#111">930</text>
+<rect x="210" y="147" width="96" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="300" y="162.5" text-anchor="end" fill="#111">4</text>
+<rect x="306" y="147" width="120" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="426" y="147" width="160" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+</svg></figure></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>새 자료는 마지막 줄 바로 (　　　　)에 쓰고, 수식 범위의 (　　　　) 행 번호를 확인합니다. <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>수식과 결과를 이으세요. ㉠ 새 줄이 빠짐　㉡ 첫 줄이 빠짐　㉢ 여섯 줄을 모두 더함 <em class="hd-kind">짝짓기</em></h2>
+<p><code>=SUM(C4:C8)</code> (　　　)　　　<code>=SUM(C4:C9)</code> (　　　)　　　<code>=SUM(C5:C9)</code> (　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>위 화면의 수식 두 개에서 고쳐야 할 행 번호에 ○ 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — B4~B12의 합계가 52였습니다. B13에 7을 새로 넣었습니다. <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>수식이 <code>=SUM(B4:B12)</code>이면 그대로 52 → 끝 행을 <b>13</b>으로 → <code>=SUM(B4:B13)</code> → 52 + 7 = <b>59</b></p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>불량 합계를 고치세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">고치기 전 값</th><th class="c">고친 수식</th><th class="c">고친 뒤 값</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>생산 합계를 고치고 손으로 검산하세요. 고치기 전 값은 4,600입니다. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">고친 수식</th><th class="c">고친 뒤 값</th><th class="c">검산(전 합계 + 새 값)</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 엑셀 「전표」 16행에 N13 와셔(수량 100, 단가 50)를 넣고 집계 수식을 고치세요. <em class="hd-kind">혼자 풀기</em></h2>
+<table><colgroup><col style="width:16%"><col style="width:46%"><col style="width:19%"><col style="width:19%"></colgroup><thead><tr><th class="c">N13 금액</th><th class="c">고친 B4의 수식</th><th class="c">와셔 합계</th><th class="c">전체 합계</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table><p>검산　와셔 (　　　　　　) + (　　　　　)　　전체 (　　　　　　　) + (　　　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>합계가 바뀌었는지 알려면 새 줄을 넣기 전에 무엇을 해야 할까요? <em class="hd-kind">확인</em></h2>
+<p>(　　) 고치기 전 합계를 적어 둔다　　　(　　) 차트를 지운다</p></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번은 「16주 · 새 전표와 범위 확인」에 씁니다.</p>
+<p><b>다음 주(17주)</b> 새 교대 전표 세 건을 넣고 제출할 파일을 완성합니다.</p></footer>
+</article>
+</body></html>

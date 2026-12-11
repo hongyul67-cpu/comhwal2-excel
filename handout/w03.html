@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3주 유인물 · 복사한 수식의 주소를 예측하고 확인하기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style><style>.hd td.hd-blank{height:10mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2/sheet-basic.html?w=3#slides">3주 수업 슬라이드</a><a href="../files/week/w03-start_v1.xlsx" download="컴활2급_03주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w3">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2/sheet-basic.html?w=3#practice">확인 연습</a><a href="m1-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2/sheet-basic.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 3주(5~6차시) · 유인물 · 모듈 1 「스프레드시트 기본 개념 설명하기」</p>
+<h1>복사한 수식의 주소를 예측하고 확인하기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 3주 두 장 「아래로 복사하면 행 번호가 함께 내려간다」 · <b>3주 시작 파일</b><br><b>지난주에서 받는 값</b> 2주 — 칸을 눌러 수식 입력줄을 읽는 방법. 오늘은 입력줄에서 주소를 읽습니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · R-18 자재 구매표 · 4행에만 수식을 넣은 상태(칸에 수식이 보이게 했음, 단가는 연습용)</p>
+<figure style="width:151mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 616 149" role="img" aria-label="R-18 자재 구매표. D4에는 수량 곱하기 단가, E4에는 부가세 수식이 있다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="150" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="109" y="16" text-anchor="middle" fill="#111">A</text>
+<rect x="184" y="1" width="60" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="214" y="16" text-anchor="middle" fill="#111">B</text>
+<rect x="244" y="1" width="90" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="289" y="16" text-anchor="middle" fill="#111">C</text>
+<rect x="334" y="1" width="140" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="404" y="16" text-anchor="middle" fill="#111">D</text>
+<rect x="474" y="1" width="140" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="544" y="16" text-anchor="middle" fill="#111">E</text>
+<rect x="1" y="21" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="36.5" text-anchor="middle" fill="#111">1</text>
+<rect x="34" y="21" width="150" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="184" y="21" width="60" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="244" y="21" width="90" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="334" y="21" width="140" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="404" y="36.5" text-anchor="middle" fill="#111" font-weight="700">부가세율</text>
+<rect x="474" y="21" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="608" y="36.5" text-anchor="end" fill="#111">0.1</text>
+<rect x="1" y="42" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="57.5" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="42" width="150" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="109" y="57.5" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="184" y="42" width="60" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="214" y="57.5" text-anchor="middle" fill="#111" font-weight="700">수량</text>
+<rect x="244" y="42" width="90" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="289" y="57.5" text-anchor="middle" fill="#111" font-weight="700">단가(원)</text>
+<rect x="334" y="42" width="140" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="404" y="57.5" text-anchor="middle" fill="#111" font-weight="700">금액(원)</text>
+<rect x="474" y="42" width="140" height="21" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="544" y="57.5" text-anchor="middle" fill="#111" font-weight="700">부가세(원)</text>
+<rect x="1" y="63" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="78.5" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="63" width="150" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="78.5" text-anchor="start" fill="#111">강판 SS275 t6</text>
+<rect x="184" y="63" width="60" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="238" y="78.5" text-anchor="end" fill="#111">10</text>
+<rect x="244" y="63" width="90" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="328" y="78.5" text-anchor="end" fill="#111">18,000</text>
+<rect x="334" y="63" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="340" y="78.5" text-anchor="start" fill="#111">=B4*C4</text>
+<rect x="474" y="63" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="480" y="78.5" text-anchor="start" fill="#111">=D4*$E$1</text>
+<rect x="1" y="84" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="99.5" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="84" width="150" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="99.5" text-anchor="start" fill="#111">베어링 6204</text>
+<rect x="184" y="84" width="60" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="238" y="99.5" text-anchor="end" fill="#111">12</text>
+<rect x="244" y="84" width="90" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="328" y="99.5" text-anchor="end" fill="#111">3,200</text>
+<rect x="334" y="84" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="474" y="84" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="105" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="120.5" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="105" width="150" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="120.5" text-anchor="start" fill="#111">육각 볼트 M10</text>
+<rect x="184" y="105" width="60" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="238" y="120.5" text-anchor="end" fill="#111">30</text>
+<rect x="244" y="105" width="90" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="328" y="120.5" text-anchor="end" fill="#111">150</text>
+<rect x="334" y="105" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="474" y="105" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="126" width="33" height="21" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="141.5" text-anchor="middle" fill="#111">7</text>
+<rect x="34" y="126" width="150" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="141.5" text-anchor="start" fill="#111">스프링 와셔</text>
+<rect x="184" y="126" width="60" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="238" y="141.5" text-anchor="end" fill="#111">30</text>
+<rect x="244" y="126" width="90" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="328" y="141.5" text-anchor="end" fill="#111">40</text>
+<rect x="334" y="126" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="474" y="126" width="140" height="21" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+</svg></figure></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>한 행 아래로 복사하면 $가 없는 행 번호는 (　　　)만큼 커지고, $가 붙은 행 번호는 (　　　　　). <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>두 행 아래로 복사한 뒤의 주소를 이으세요. ㉠ B$4　㉡ B6　㉢ $B6 <em class="hd-kind">짝짓기</em></h2>
+<p>B4 → (　　　)　　　　B$4 → (　　　)　　　　$B4 → (　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>위 화면의 E4 수식에서 <b>늘 같은 칸</b>을 보게 하는 부분에 ○ 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — F2의 <code>=D2*E2</code>를 F6까지 채우면 F6의 수식은? <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>2행에서 6행까지 <b>4행</b> 아래 → 두 주소의 행 번호에 모두 4를 더함 → <code>=D6*E6</code> → 입력줄로 확인</p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>D4를 D7까지 채웠습니다. 예제처럼 D7의 수식과 값을 쓰세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">내려간 행 수</th><th class="c">D7의 수식</th><th class="c">D7의 값(원)</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>E4를 E6까지 채웠습니다. $를 빠뜨린 짝의 수식 <code>=D4*E1</code>과 비교하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup><thead><tr><th class="c"></th><th class="c">바른 수식을 복사한 E6</th><th class="c">짝의 수식을 복사한 E6</th></tr></thead><tbody><tr><th class="c">E6의 수식</th><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 자료의 D4를 D9까지 채웠습니다. 짝의 예측은 「D9는 <code>=B4*C9</code>」입니다. 바르게 고치고 손으로 검산하세요. <em class="hd-kind">혼자 풀기</em></h2>
+<table><colgroup><col style="width:9%"><col style="width:44%"><col style="width:15%"><col style="width:15%"><col style="width:17%"></colgroup><thead><tr><th class="c">행</th><th class="c">A 품목</th><th class="c">B 수량</th><th class="c">C 단가</th><th class="c">D 금액</th></tr></thead><tbody><tr><td class="c">4</td><td class="c">볼트 M8</td><td class="c">40</td><td class="c">120</td><td class="c">=B4*C4</td></tr><tr><td class="c">5~8</td><td class="c">와셔 · 너트 · 베어링 · 절삭유</td><td class="c">…</td><td class="c">…</td><td class="c">…</td></tr><tr><td class="c">9</td><td class="c">작업 장갑</td><td class="c">20</td><td class="c">700</td><td class="c">?</td></tr></tbody></table><div style="height:1mm"></div><table><colgroup><col style="width:26%"><col style="width:24%"><col style="width:50%"></colgroup><thead><tr><th class="c">D9의 바른 수식</th><th class="c">D9의 값(검산)</th><th class="c">짝의 예측이 틀린 까닭</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>채운 수식은 어느 칸을 눌러 확인하는 것이 좋을까요? <em class="hd-kind">확인</em></h2>
+<p>(　　) 첫 행만　　　(　　) 첫 행과 마지막 행　　까닭 (　　　　　　　　　　　　　　　　)</p></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번 답은 「3주 · 참조 주소 수정 카드」에 씁니다.</p>
+<p><b>다음 주(4주)</b> 전표에서 필요한 행만 골라 보고 원래대로 되돌립니다.</p></footer>
+</article>
+</body></html>

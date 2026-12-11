@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8주 유인물 · 합계 범위의 첫 칸과 끝 칸 정하기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style><style>.hd td.hd-blank{height:12mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=8#slides">8주 수업 슬라이드</a><a href="../files/week/w08-start_v1.xlsx" download="컴활2급_08주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w8">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=8#practice">확인 연습</a><a href="m2-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 8주(15~16차시) · 유인물 · 모듈 2 「자재 입출고표에 계산식 입력하기」</p>
+<h1>합계 범위의 첫 칸과 끝 칸 정하기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 8주 두 장 「마지막 거래까지 합산하기」 · <b>8주 시작 파일</b> · 과제 엑셀은 <b>입출고 파일</b><br><b>지난주에서 받는 값</b> 7주 7번 — 전표 40건은 4행에서 시작해 43행에서 끝납니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · R-18 자재 구매표 · 합계 칸 D8에 넣어 본 세 수식</p>
+<figure style="width:117mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 476 161" role="img" aria-label="R-18 자재 구매표. 금액 네 칸과 합계 칸이 있고 합계 칸은 비어 있다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="150" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="109" y="16" text-anchor="middle" fill="#111">A</text>
+<rect x="184" y="1" width="70" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="219" y="16" text-anchor="middle" fill="#111">B</text>
+<rect x="254" y="1" width="100" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="304" y="16" text-anchor="middle" fill="#111">C</text>
+<rect x="354" y="1" width="120" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="414" y="16" text-anchor="middle" fill="#111">D</text>
+<rect x="1" y="21" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="37.5" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="21" width="150" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="109" y="37.5" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="184" y="21" width="70" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="219" y="37.5" text-anchor="middle" fill="#111" font-weight="700">수량</text>
+<rect x="254" y="21" width="100" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="304" y="37.5" text-anchor="middle" fill="#111" font-weight="700">단가(원)</text>
+<rect x="354" y="21" width="120" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="414" y="37.5" text-anchor="middle" fill="#111" font-weight="700">금액(원)</text>
+<rect x="1" y="44" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="60.5" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="44" width="150" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="60.5" text-anchor="start" fill="#111">강판 SS275 t6</text>
+<rect x="184" y="44" width="70" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="60.5" text-anchor="end" fill="#111">10</text>
+<rect x="254" y="44" width="100" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="60.5" text-anchor="end" fill="#111">18,000</text>
+<rect x="354" y="44" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="60.5" text-anchor="end" fill="#111">180,000</text>
+<rect x="1" y="67" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="83.5" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="67" width="150" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="83.5" text-anchor="start" fill="#111">베어링 6204</text>
+<rect x="184" y="67" width="70" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="83.5" text-anchor="end" fill="#111">12</text>
+<rect x="254" y="67" width="100" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="83.5" text-anchor="end" fill="#111">3,200</text>
+<rect x="354" y="67" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="83.5" text-anchor="end" fill="#111">38,400</text>
+<rect x="1" y="90" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="106.5" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="90" width="150" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="106.5" text-anchor="start" fill="#111">육각 볼트 M10</text>
+<rect x="184" y="90" width="70" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="106.5" text-anchor="end" fill="#111">30</text>
+<rect x="254" y="90" width="100" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="106.5" text-anchor="end" fill="#111">150</text>
+<rect x="354" y="90" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="106.5" text-anchor="end" fill="#111">4,500</text>
+<rect x="1" y="113" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="129.5" text-anchor="middle" fill="#111">7</text>
+<rect x="34" y="113" width="150" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="129.5" text-anchor="start" fill="#111">스프링 와셔</text>
+<rect x="184" y="113" width="70" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="248" y="129.5" text-anchor="end" fill="#111">30</text>
+<rect x="254" y="113" width="100" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="129.5" text-anchor="end" fill="#111">40</text>
+<rect x="354" y="113" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="129.5" text-anchor="end" fill="#111">1,200</text>
+<rect x="1" y="136" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="152.5" text-anchor="middle" fill="#111">8</text>
+<rect x="34" y="136" width="150" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="184" y="136" width="70" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="254" y="136" width="100" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="304" y="152.5" text-anchor="middle" fill="#111" font-weight="700">합계</text>
+<rect x="354" y="136" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+</svg></figure><p>㉠ <code>=SUM(D4:D7)</code>　　　㉡ <code>=SUM(D4:D6)</code>　　　㉢ <code>=SUM(D4:D8)</code></p></section>
+<section class="hd-q"><h2><span class="hd-n">1</span><code>=SUM(첫 칸:끝 칸)</code>에서 쌍점(:)은 첫 칸(　　　　) 끝 칸(　　　　)라는 뜻입니다. <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>위의 ㉠ ㉡ ㉢과 결과를 이으세요. <em class="hd-kind">짝짓기</em></h2>
+<p>와셔가 빠진다 (　　　)　　네 품목을 모두 더한다 (　　　)　　자기 칸까지 더해 순환 참조가 된다 (　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>합계 범위의 첫 칸과 끝 칸에 ○ 하고 두 칸을 세로선으로 이으세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — E5~E9에 2,000 / 3,000 / 5,000 / 4,000 / 6,000원이 있습니다. <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>첫 금액 E5, 마지막 금액 E9 → <code>=SUM(E5:E9)</code> → 손으로 더해도 <b>20,000원</b></p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>구매표의 D8에 넣을 수식과 결과를 쓰세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">첫 칸</th><th class="c">끝 칸</th><th class="c">D8의 수식</th><th class="c">합계(원)</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>㉡으로 구한 합계는 얼마이고, 얼마가 모자라나요? <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">㉡의 결과(원)</th><th class="c">모자란 금액(원)</th><th class="c">빠진 품목</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 엑셀 G44에 「거래금액 합계」를 쓰고 H44에 합계를 구하세요. <em class="hd-kind">혼자 풀기</em></h2>
+<table><colgroup><col style="width:24%"><col style="width:24%"><col style="width:28%"><col style="width:24%"></colgroup><thead><tr><th class="c">첫 칸 · 전표번호</th><th class="c">끝 칸 · 전표번호</th><th class="c">H44의 수식</th><th class="c">합계(원)</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>짝의 합계가 나보다 정확히 1,032,000원 적습니다. 짝의 수식에서 먼저 볼 곳은? <em class="hd-kind">확인</em></h2>
+<p>(　　) 범위의 끝 칸　　　(　　) 글꼴　　　빠졌을 전표는 (　　　　)행</p><p>그렇게 판단한 까닭</p><div class="hd-lines"><i></i></div></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번의 수식은 「40건의 합계를 낸 H44의 수식」, 합계는 「변경 전 H44 합계」에 씁니다.</p>
+<p><b>다음 주(9주)</b> 첫 전표의 수량을 고치고 합계가 얼마나 바뀌는지 예측합니다.</p></footer>
+</article>
+</body></html>

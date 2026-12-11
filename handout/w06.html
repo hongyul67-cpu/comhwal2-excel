@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6주 유인물 · 첫 행에 수식을 넣고 둘째 행까지 채우기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style><style>.hd td.hd-blank{height:12mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=6#slides">6주 수업 슬라이드</a><a href="../files/week/w06-start_v1.xlsx" download="컴활2급_06주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w6">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=6#practice">확인 연습</a><a href="m2-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 6주(11~12차시) · 유인물 · 모듈 2 「자재 입출고표에 계산식 입력하기」</p>
+<h1>첫 행에 수식을 넣고 둘째 행까지 채우기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 6주 두 장 「다음 전표로 수식 채우기」 · <b>6주 시작 파일</b> · 과제 엑셀은 <b>입출고 파일</b><br><b>지난주에서 받는 값</b> 5주 7번 — 첫 전표의 수량 칸·단가 칸 주소와 손으로 곱한 금액</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · R-18 재고표 · 3월 2일부터 12일까지의 기초 재고와 입고·출고를 품목별로 모은 것</p>
+<figure style="width:144mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 586 115" role="img" aria-label="R-18 재고표. 품목, 기초 재고, 입고, 출고, 현재 재고 열이 있고 현재 재고는 비어 있다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="170" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="119" y="16" text-anchor="middle" fill="#111">A</text>
+<rect x="204" y="1" width="100" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="254" y="16" text-anchor="middle" fill="#111">B</text>
+<rect x="304" y="1" width="80" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="344" y="16" text-anchor="middle" fill="#111">C</text>
+<rect x="384" y="1" width="80" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="424" y="16" text-anchor="middle" fill="#111">D</text>
+<rect x="464" y="1" width="120" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="524" y="16" text-anchor="middle" fill="#111">E</text>
+<rect x="1" y="21" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="37.5" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="21" width="170" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="119" y="37.5" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="204" y="21" width="100" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="254" y="37.5" text-anchor="middle" fill="#111" font-weight="700">기초 재고</text>
+<rect x="304" y="21" width="80" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="344" y="37.5" text-anchor="middle" fill="#111" font-weight="700">입고</text>
+<rect x="384" y="21" width="80" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="424" y="37.5" text-anchor="middle" fill="#111" font-weight="700">출고</text>
+<rect x="464" y="21" width="120" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="524" y="37.5" text-anchor="middle" fill="#111" font-weight="700">현재 재고</text>
+<rect x="1" y="44" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="60.5" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="44" width="170" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="60.5" text-anchor="start" fill="#111">강판 SS275 t6(장)</text>
+<rect x="204" y="44" width="100" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="298" y="60.5" text-anchor="end" fill="#111">20</text>
+<rect x="304" y="44" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="378" y="60.5" text-anchor="end" fill="#111">10</text>
+<rect x="384" y="44" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="458" y="60.5" text-anchor="end" fill="#111">12</text>
+<rect x="464" y="44" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="67" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="83.5" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="67" width="170" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="83.5" text-anchor="start" fill="#111">베어링 6204(개)</text>
+<rect x="204" y="67" width="100" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="298" y="83.5" text-anchor="end" fill="#111">4</text>
+<rect x="304" y="67" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="378" y="83.5" text-anchor="end" fill="#111">12</text>
+<rect x="384" y="67" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="458" y="83.5" text-anchor="end" fill="#111">2</text>
+<rect x="464" y="67" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="90" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="106.5" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="90" width="170" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="106.5" text-anchor="start" fill="#111">육각 볼트 M10(개)</text>
+<rect x="204" y="90" width="100" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="298" y="106.5" text-anchor="end" fill="#111">30</text>
+<rect x="304" y="90" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="378" y="106.5" text-anchor="end" fill="#111">0</text>
+<rect x="384" y="90" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="458" y="106.5" text-anchor="end" fill="#111">4</text>
+<rect x="464" y="90" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+</svg></figure></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>수식은 (　　) 기호로 시작합니다. 숫자 대신 칸의 (　　　　)를 쓰면 다시 계산됩니다. <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>알맞은 것을 이으세요. ㉠ 글자로 남음　㉡ 지금만 맞음　㉢ 수량을 고치면 다시 계산 <em class="hd-kind">짝짓기</em></h2>
+<p><code>=25*3200</code> → (　　　)　　　<code>F4*G4</code> → (　　　)　　　<code>=F4*G4</code> → (　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>강판의 현재 재고를 구할 때 쓸 칸 <b>세 개</b>에 ○ 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — 강판의 현재 재고 <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>기초 재고에 입고를 더하고 출고를 뺀다 → E4에 <code>=B4+C4-D4</code> → 20 + 10 − 12 = <b>18</b>장</p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>베어링의 현재 재고를 구하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">E5에 넣을 수식</th><th class="c">손 계산</th><th class="c">현재 재고</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>육각 볼트의 현재 재고를 구하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">E6에 넣을 수식</th><th class="c">손 계산</th><th class="c">현재 재고</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 엑셀의 H4에 첫 전표의 수식을 넣고 H5까지 채우세요. 손 계산과도 비교하세요. <em class="hd-kind">혼자 풀기</em></h2>
+<table><colgroup><col style="width:10%"><col style="width:28%"><col style="width:24%"><col style="width:24%"><col style="width:14%"></colgroup><thead><tr><th class="c">칸</th><th class="c">입력줄의 수식</th><th class="c">화면의 금액(원)</th><th class="c">손으로 곱한 값</th><th class="c">같은가?</th></tr></thead><tbody><tr><th class="c">H4</th><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr><tr><th class="c">H5</th><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>H5의 수식이 <code>=F4*G5</code>라면 무엇이 잘못됐나요? 어느 칸을 무엇으로 고칠까요? <em class="hd-kind">확인</em></h2>
+<p>H5는 (　　　　　)행의 수량을 쓰고 있다. F4를 (　　　　　)로 고친다.</p><p>이런 잘못을 빨리 찾으려면 무엇을 보면 좋을까요?</p><div class="hd-lines"><i></i></div></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번처럼 확인한 수식이 「마지막 전표 H43의 수식」까지 이어집니다. 엑셀을 저장하고 종이도 보관하세요.</p>
+<p><b>다음 주(7주)</b> 40건 끝까지 채우고 중간에 어긋난 수식을 찾습니다.</p></footer>
+</article>
+</body></html>

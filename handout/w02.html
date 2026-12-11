@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2주 유인물 · 화면에 보이는 값과 저장된 값 구별하기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style><style>.hd td.hd-blank{height:9mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2/sheet-basic.html?w=2#slides">2주 수업 슬라이드</a><a href="../files/week/w02-start_v1.xlsx" download="컴활2급_02주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w2">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2/sheet-basic.html?w=2#practice">확인 연습</a><a href="m1-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2/sheet-basic.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 2주(3~4차시) · 유인물 · 모듈 1 「스프레드시트 기본 개념 설명하기」</p>
+<h1>화면에 보이는 값과 저장된 값 구별하기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 2주 두 장 「보이는 모양과 저장된 값」 · 엑셀 <b>2주 시작 파일</b><br><b>지난주에서 받는 값</b> 1주 8번 — 단위는 값에 붙이지 않고 열 이름이나 표시 형식으로 보여 줍니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 받침대 작업에 쓴 소모품 구입표 · C4를 누른 상태(단가는 연습용)</p>
+<figure style="width:117mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 476 145" role="img" aria-label="소모품 구입표. 단가와 금액 칸에는 정수만 보이고 수식 입력줄에는 3450.6이 보인다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="70" height="24" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="36" y="18" text-anchor="middle" fill="#111" font-weight="700">C4</text>
+<rect x="71" y="1" width="34" height="24" rx="0" fill="#eef1f4" stroke="#333" stroke-width="1"/>
+<text x="88" y="18" text-anchor="middle" fill="#111">fx</text>
+<rect x="105" y="1" width="369" height="24" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="114" y="18" text-anchor="start" fill="#111">3450.6</text>
+<rect x="1" y="31" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="31" width="130" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="99" y="46" text-anchor="middle" fill="#111">A</text>
+<rect x="164" y="31" width="80" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="204" y="46" text-anchor="middle" fill="#111">B</text>
+<rect x="244" y="31" width="110" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="299" y="46" text-anchor="middle" fill="#111">C</text>
+<rect x="354" y="31" width="120" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="414" y="46" text-anchor="middle" fill="#111">D</text>
+<rect x="1" y="51" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="67.5" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="51" width="130" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="99" y="67.5" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="164" y="51" width="80" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="204" y="67.5" text-anchor="middle" fill="#111" font-weight="700">수량</text>
+<rect x="244" y="51" width="110" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="299" y="67.5" text-anchor="middle" fill="#111" font-weight="700">단가(원)</text>
+<rect x="354" y="51" width="120" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="414" y="67.5" text-anchor="middle" fill="#111" font-weight="700">금액(원)</text>
+<rect x="1" y="74" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="90.5" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="74" width="130" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="90.5" text-anchor="start" fill="#111">윤활유(L)</text>
+<rect x="164" y="74" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="238" y="90.5" text-anchor="end" fill="#111">2</text>
+<rect x="244" y="74" width="110" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="90.5" text-anchor="end" fill="#111">3,451</text>
+<rect x="245" y="75" width="108" height="21" fill="none" stroke="#111" stroke-width="2.6"/>
+<rect x="354" y="74" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="90.5" text-anchor="end" fill="#111">6,901</text>
+<rect x="1" y="97" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="113.5" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="97" width="130" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="113.5" text-anchor="start" fill="#111">세척액(L)</text>
+<rect x="164" y="97" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="238" y="113.5" text-anchor="end" fill="#111">5</text>
+<rect x="244" y="97" width="110" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="113.5" text-anchor="end" fill="#111">1,280</text>
+<rect x="354" y="97" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="113.5" text-anchor="end" fill="#111">6,402</text>
+<rect x="1" y="120" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="136.5" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="120" width="130" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="136.5" text-anchor="start" fill="#111">보호캡(개)</text>
+<rect x="164" y="120" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="238" y="136.5" text-anchor="end" fill="#111">40</text>
+<rect x="244" y="120" width="110" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="348" y="136.5" text-anchor="end" fill="#111">63</text>
+<rect x="354" y="120" width="120" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="468" y="136.5" text-anchor="end" fill="#111">2,500</text>
+</svg></figure><p>입력줄의 값: C4 = 3450.6　C5 = 1280.4　C6 = 62.5　　표시 형식은 모두 <code>#,##0</code> (정수까지만 보임)</p></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>표시 형식은 (　　　　　　)만 바꿉니다. 계산에는 (　　　　　　) 값을 씁니다. <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>칸에 1234.5가 있습니다. 표시 형식마다 보이는 글자를 이으세요. ㉠ 1,234.5　㉡ 1,235원　㉢ 1,235 <em class="hd-kind">짝짓기</em></h2>
+<p><code>#,##0</code> → (　　　)　　　<code>#,##0.0</code> → (　　　)　　　<code>#,##0"원"</code> → (　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>위 화면에서 C4에 <b>저장된 값</b>을 볼 수 있는 자리에 ○ 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — 칸에 7.4가 있고 화면에는 7로 보입니다. 10을 곱하면? <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>계산에 쓰는 값은 보이는 7이 아니라 저장된 7.4 → 7.4 × 10 = <b>74</b> (7 × 10 = 70이 아님)</p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>윤활유 금액을 짝은 3,451 × 2 = 6,902라고 했습니다. 예제처럼 고치세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">저장된 단가</th><th class="c">저장된 금액(곱셈)</th><th class="c">화면에 보이는 금액</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>보호캡 단가의 표시 형식을 <code>#,##0"원"</code>으로 바꾸었습니다. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">보이는 단가</th><th class="c">입력줄의 단가</th><th class="c">금액 D6</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 자료입니다. 짝은 「1,251 × 3은 3,753인데 3,752가 나왔으니 엑셀이 틀렸다」고 했습니다. 단가를 「1,251원」으로 보이게 바꾼 뒤도 채우고, 짝의 말을 고치세요. <em class="hd-kind">혼자 풀기</em></h2>
+<div class="hd-two"><div><figure style="width:81mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 331 99" role="img" aria-label="단가와 금액 표시" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="70" height="24" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="36" y="18" text-anchor="middle" fill="#111" font-weight="700">C4</text>
+<rect x="71" y="1" width="34" height="24" rx="0" fill="#eef1f4" stroke="#333" stroke-width="1"/>
+<text x="88" y="18" text-anchor="middle" fill="#111">fx</text>
+<rect x="105" y="1" width="224" height="24" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="114" y="18" text-anchor="start" fill="#111">1250.5</text>
+<rect x="1" y="31" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="31" width="80" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="74" y="46" text-anchor="middle" fill="#111">A</text>
+<rect x="114" y="31" width="55" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="141.5" y="46" text-anchor="middle" fill="#111">B</text>
+<rect x="169" y="31" width="80" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="209" y="46" text-anchor="middle" fill="#111">C</text>
+<rect x="249" y="31" width="80" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="289" y="46" text-anchor="middle" fill="#111">D</text>
+<rect x="1" y="51" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="67.5" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="51" width="80" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="74" y="67.5" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="114" y="51" width="55" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="141.5" y="67.5" text-anchor="middle" fill="#111" font-weight="700">수량</text>
+<rect x="169" y="51" width="80" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="209" y="67.5" text-anchor="middle" fill="#111" font-weight="700">단가</text>
+<rect x="249" y="51" width="80" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="289" y="67.5" text-anchor="middle" fill="#111" font-weight="700">금액</text>
+<rect x="1" y="74" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="90.5" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="74" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="90.5" text-anchor="start" fill="#111">절삭유</text>
+<rect x="114" y="74" width="55" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="163" y="90.5" text-anchor="end" fill="#111">3</text>
+<rect x="169" y="74" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="243" y="90.5" text-anchor="end" fill="#111">1,251</text>
+<rect x="170" y="75" width="78" height="21" fill="none" stroke="#111" stroke-width="2.6"/>
+<rect x="249" y="74" width="80" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="323" y="90.5" text-anchor="end" fill="#111">3,752</text>
+</svg></figure></div><div><table><colgroup><col style="width:42%"><col style="width:30%"><col style="width:28%"></colgroup><thead><tr><th class="c"></th><th class="c">단가 입력줄</th><th class="c">금액</th></tr></thead><tbody><tr><th class="c">바꾸기 전</th><td class="hd-blank"></td><td class="hd-blank"></td></tr><tr><th class="c">「원」을 붙인 뒤</th><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></div></div><p>짝의 말을 고친 문장</p><div class="hd-lines"><i></i><i></i></div></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>정말 소수를 없앤 값으로 계산해야 한다면? ○ 하세요. <em class="hd-kind">확인</em></h2>
+<p>(　　) 소수 자리가 안 보이게 표시 형식을 바꾼다　　　(　　) ROUND 함수로 반올림한 값을 만든다</p></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번 답은 「2주 · 단가 표시 전후」에 씁니다.</p>
+<p><b>다음 주(3주)</b> 첫 행의 수식을 아래로 복사했을 때 주소가 어떻게 바뀌는지 예측합니다.</p></footer>
+</article>
+</body></html>

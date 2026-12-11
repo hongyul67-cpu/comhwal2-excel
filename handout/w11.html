@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11주 유인물 · 품목별로 모으고 원자료 합계와 맞추기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2-excel/chart-check.html?w=11#slides">11주 수업 슬라이드</a><a href="../files/week/w11-start_v1.xlsx" download="컴활2급_11주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w11">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/chart-check.html?w=11#practice">확인 연습</a><a href="m3-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/chart-check.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 11주(21~22차시) · 유인물 · 모듈 3 「조건 변경 후 표와 차트 점검하기」</p>
+<h1>품목별로 모으고 원자료 합계와 맞추기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 11주 두 장 「품목별로 모으고 원자료와 맞춘다」 · <b>11주 시작 파일</b> · 과제 <b>입고 엑셀</b><br><b>지난주에서 받는 값</b> 10주 — 복사해도 움직이지 않을 범위에는 $를 붙이고, 범위의 끝 행을 확인합니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · R-18 구매 전표(추가 구매 포함)와 집계 칸</p>
+<div class="hd-two"><div><figure style="width:84mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 342 163" role="img" aria-label="R-18 구매 전표 여섯 건" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="46" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="57" y="16" text-anchor="middle" fill="#111">A</text>
+<rect x="80" y="1" width="66" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="113" y="16" text-anchor="middle" fill="#111">B</text>
+<rect x="146" y="1" width="46" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="169" y="16" text-anchor="middle" fill="#111">C</text>
+<rect x="192" y="1" width="66" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="225" y="16" text-anchor="middle" fill="#111">D</text>
+<rect x="258" y="1" width="82" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="299" y="16" text-anchor="middle" fill="#111">E</text>
+<rect x="1" y="21" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="36" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="21" width="46" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="57" y="36" text-anchor="middle" fill="#111" font-weight="700">전표</text>
+<rect x="80" y="21" width="66" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="113" y="36" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="146" y="21" width="46" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="169" y="36" text-anchor="middle" fill="#111" font-weight="700">수량</text>
+<rect x="192" y="21" width="66" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="225" y="36" text-anchor="middle" fill="#111" font-weight="700">단가</text>
+<rect x="258" y="21" width="82" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="299" y="36" text-anchor="middle" fill="#111" font-weight="700">금액</text>
+<rect x="1" y="41" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="56" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="41" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="56" text-anchor="start" fill="#111">P01</text>
+<rect x="80" y="41" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="86" y="56" text-anchor="start" fill="#111">베어링</text>
+<rect x="146" y="41" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="186" y="56" text-anchor="end" fill="#111">12</text>
+<rect x="192" y="41" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="252" y="56" text-anchor="end" fill="#111">3,200</text>
+<rect x="258" y="41" width="82" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="334" y="56" text-anchor="end" fill="#111">38,400</text>
+<rect x="1" y="61" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="76" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="61" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="76" text-anchor="start" fill="#111">P02</text>
+<rect x="80" y="61" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="86" y="76" text-anchor="start" fill="#111">볼트</text>
+<rect x="146" y="61" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="186" y="76" text-anchor="end" fill="#111">20</text>
+<rect x="192" y="61" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="252" y="76" text-anchor="end" fill="#111">150</text>
+<rect x="258" y="61" width="82" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="334" y="76" text-anchor="end" fill="#111">3,000</text>
+<rect x="1" y="81" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="96" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="81" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="96" text-anchor="start" fill="#111">P03</text>
+<rect x="80" y="81" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="86" y="96" text-anchor="start" fill="#111">강판</text>
+<rect x="146" y="81" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="186" y="96" text-anchor="end" fill="#111">10</text>
+<rect x="192" y="81" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="252" y="96" text-anchor="end" fill="#111">18,000</text>
+<rect x="258" y="81" width="82" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="334" y="96" text-anchor="end" fill="#111">180,000</text>
+<rect x="1" y="101" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="116" text-anchor="middle" fill="#111">7</text>
+<rect x="34" y="101" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="116" text-anchor="start" fill="#111">P04</text>
+<rect x="80" y="101" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="86" y="116" text-anchor="start" fill="#111">볼트</text>
+<rect x="146" y="101" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="186" y="116" text-anchor="end" fill="#111">10</text>
+<rect x="192" y="101" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="252" y="116" text-anchor="end" fill="#111">150</text>
+<rect x="258" y="101" width="82" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="334" y="116" text-anchor="end" fill="#111">1,500</text>
+<rect x="1" y="121" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="136" text-anchor="middle" fill="#111">8</text>
+<rect x="34" y="121" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="136" text-anchor="start" fill="#111">P05</text>
+<rect x="80" y="121" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="86" y="136" text-anchor="start" fill="#111">베어링</text>
+<rect x="146" y="121" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="186" y="136" text-anchor="end" fill="#111">4</text>
+<rect x="192" y="121" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="252" y="136" text-anchor="end" fill="#111">3,200</text>
+<rect x="258" y="121" width="82" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="334" y="136" text-anchor="end" fill="#111">12,800</text>
+<rect x="1" y="141" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="156" text-anchor="middle" fill="#111">9</text>
+<rect x="34" y="141" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="156" text-anchor="start" fill="#111">P06</text>
+<rect x="80" y="141" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="86" y="156" text-anchor="start" fill="#111">와셔</text>
+<rect x="146" y="141" width="46" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="186" y="156" text-anchor="end" fill="#111">30</text>
+<rect x="192" y="141" width="66" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="252" y="156" text-anchor="end" fill="#111">40</text>
+<rect x="258" y="141" width="82" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="334" y="156" text-anchor="end" fill="#111">1,200</text>
+</svg></figure></div><div><figure style="width:70mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 286 163" role="img" aria-label="품목별 집계 칸. 금액 칸은 비어 있다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="100" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="84" y="16" text-anchor="middle" fill="#111">G</text>
+<rect x="134" y="1" width="150" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="209" y="16" text-anchor="middle" fill="#111">H</text>
+<rect x="1" y="21" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="36" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="21" width="100" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="84" y="36" text-anchor="middle" fill="#111" font-weight="700">품목</text>
+<rect x="134" y="21" width="150" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="209" y="36" text-anchor="middle" fill="#111" font-weight="700">금액(원)</text>
+<rect x="1" y="41" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="56" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="41" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="56" text-anchor="start" fill="#111">베어링</text>
+<rect x="134" y="41" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="61" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="76" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="61" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="76" text-anchor="start" fill="#111">볼트</text>
+<rect x="134" y="61" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="81" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="96" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="81" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="96" text-anchor="start" fill="#111">강판</text>
+<rect x="134" y="81" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="101" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="116" text-anchor="middle" fill="#111">7</text>
+<rect x="34" y="101" width="100" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="116" text-anchor="start" fill="#111">와셔</text>
+<rect x="134" y="101" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="121" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="136" text-anchor="middle" fill="#111">8</text>
+<rect x="34" y="121" width="100" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="84" y="136" text-anchor="middle" fill="#111" font-weight="700">품목 합계</text>
+<rect x="134" y="121" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="141" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="156" text-anchor="middle" fill="#111">9</text>
+<rect x="34" y="141" width="100" height="20" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="84" y="156" text-anchor="middle" fill="#111" font-weight="700">전표 합계</text>
+<rect x="134" y="141" width="150" height="20" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="278" y="156" text-anchor="end" fill="#111">236,900</text>
+</svg></figure></div></div><p>H4에 <code>=SUMIF($B$4:$B$9,G4,$E$4:$E$9)</code>를 넣고 H7까지 채울 차례입니다.</p></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>SUMIF(조건을 찾을 범위, (　　　　), (　　　　) 범위) <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>H4 수식의 세 부분을 이으세요. ㉠ 더할 금액　㉡ 찾을 품목　㉢ 품목이 적힌 열 <em class="hd-kind">짝짓기</em></h2>
+<p><code>$B$4:$B$9</code> (　　　)　　　<code>G4</code> (　　　)　　　<code>$E$4:$E$9</code> (　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>볼트를 집계할 때 더해지는 금액 칸 <b>두 개</b>에 ○ 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — 베어링(H4) <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>B열에서 베어링은 4행과 8행 → 같은 행의 E열 38,400 + 12,800 = <b>51,200원</b></p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>볼트·강판·와셔의 금액을 구하고 품목 합계를 검산하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">볼트 H5</th><th class="c">강판 H6</th><th class="c">와셔 H7</th><th class="c">품목 합계 H8</th><th class="c">전표 합계와 같은가?</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>아래로 채운 H5의 수식은 어떻게 바뀌었나요? <em class="hd-kind">따라 풀기</em></h2>
+<p>조건 칸은 (　　　　)로 바뀌고, 범위는 (　　　　　)를 붙여 그대로 남는다.</p></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 엑셀 「집계」 시트를 완성하세요(전표 시트의 품목은 C열, 금액은 F열). <em class="hd-kind">혼자 풀기</em></h2>
+<div class="hd-two"><div><table><colgroup><col style="width:14%"><col style="width:22%"><col style="width:28%"><col style="width:36%"></colgroup><thead><tr><th class="c">행</th><th class="c">전표</th><th class="c">품목</th><th class="c">금액(원)</th></tr></thead><tbody><tr><td class="c">4</td><td class="c">N01</td><td class="c">볼트</td><td class="c">30,000</td></tr><tr><td class="c">5</td><td class="c">N02</td><td class="c">베어링</td><td class="c">40,000</td></tr><tr><td class="c">6</td><td class="c">N03</td><td class="c">와셔</td><td class="c">20,000</td></tr><tr><td class="c">7</td><td class="c">N04</td><td class="c">장갑</td><td class="c">21,000</td></tr><tr><td class="c">8</td><td class="c">N05</td><td class="c">볼트</td><td class="c">20,000</td></tr><tr><td class="c">9</td><td class="c">N06</td><td class="c">베어링</td><td class="c">20,000</td></tr></tbody></table></div><div><table><colgroup><col style="width:14%"><col style="width:22%"><col style="width:28%"><col style="width:36%"></colgroup><thead><tr><th class="c">행</th><th class="c">전표</th><th class="c">품목</th><th class="c">금액(원)</th></tr></thead><tbody><tr><td class="c">10</td><td class="c">N07</td><td class="c">장갑</td><td class="c">35,000</td></tr><tr><td class="c">11</td><td class="c">N08</td><td class="c">와셔</td><td class="c">10,000</td></tr><tr><td class="c">12</td><td class="c">N09</td><td class="c">베어링</td><td class="c">30,000</td></tr><tr><td class="c">13</td><td class="c">N10</td><td class="c">볼트</td><td class="c">10,000</td></tr><tr><td class="c">14</td><td class="c">N11</td><td class="c">장갑</td><td class="c">14,000</td></tr><tr><td class="c">15</td><td class="c">N12</td><td class="c">와셔</td><td class="c">15,000</td></tr></tbody></table></div></div><div style="height:1mm"></div><table><colgroup><col style="width:35%"><col style="width:13%"><col style="width:13%"><col style="width:13%"><col style="width:13%"><col style="width:13%"></colgroup><thead><tr><th class="c">B4의 수식</th><th class="c">볼트</th><th class="c">베어링</th><th class="c">와셔</th><th class="c">장갑</th><th class="c">B8 합계</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>품목 합계가 전표 합계보다 적습니다. 먼저 볼 것은? <em class="hd-kind">확인</em></h2>
+<p>(　　) 집계표에 없거나 다르게 적힌 품목 이름　　　(　　) 열 너비</p></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번은 「11주 · 품목별 집계표」에 씁니다. 종이와 엑셀을 17주까지 이어 씁니다.</p>
+<p><b>다음 주(12주)</b> 집계표로 세로 막대 차트를 만들고 단위를 붙입니다.</p></footer>
+</article>
+</body></html>

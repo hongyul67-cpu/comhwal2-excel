@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5주 유인물 · 입출고표에서 곱할 두 열 찾기 · 컴퓨터활용능력 2급</title>
+<link rel="stylesheet" href="https://hongyul67-cpu.github.io/links/handout.css">
+<style>.hd .hd-page>.hd-foot{margin-top:auto}.hd .hd-page>section.hd-q:last-of-type{margin-bottom:3mm}.hd td.l{text-align:left}.hd .hd-two{align-items:start}.hd .hd-ex td,.hd .hd-ex th{background:#fff}.hd table{border-collapse:separate;border-spacing:0;border-top:.3mm solid #555;border-left:.3mm solid #555}.hd th,.hd td{border-width:0 .3mm .3mm 0}.hd code{font:inherit;font-weight:700;white-space:nowrap}.hd td.w9{height:9mm}</style><style>.hd td.hd-blank{height:11mm}</style></head>
+<body class="hd">
+<nav class="hd-bar" aria-label="유인물 이동"><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=5#slides">5주 수업 슬라이드</a><a href="../files/week/w05-start_v1.xlsx" download="컴활2급_05주_시작_v1.xlsx">시작 파일(엑셀)</a><a href="https://hongyul67-cpu.github.io/links-master/semester/computer-skills-2.html#w5">17주 작업표</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html?w=5#practice">확인 연습</a><a href="m2-plus.html">보충지</a><a href="https://hongyul67-cpu.github.io/comhwal2-excel/inventory-lab.html#assignment">파일 과제</a><a href="../index.html">과목 홈</a><button type="button" onclick="print()">A4 인쇄</button></nav>
+<article class="hd-page">
+<header class="hd-head"><p class="hd-course">컴퓨터활용능력 2급 · 5주(9~10차시) · 유인물 · 모듈 2 「자재 입출고표에 계산식 입력하기」</p>
+<h1>입출고표에서 곱할 두 열 찾기</h1><p class="hd-who">반<span></span>번호<span></span>이름<span class="name"></span></p></header>
+<p class="hd-link"><b>오늘 볼 것</b> 슬라이드 5주 두 장 「거래금액은 무엇을 곱할까?」 · <b>5주 시작 파일</b> · 과제 엑셀은 <b>입출고 파일</b><br><b>지난주에서 받는 값</b> 4주 — 왼쪽 행 번호를 읽는 방법. 오늘은 열 글자와 행 번호로 칸을 부릅니다.</p>
+<section class="hd-ref" aria-label="받는 자료"><p class="hd-cap">받는 자료 · 과제 엑셀 「자재입출고」 시트의 처음 네 전표(A·C열은 줄임)</p>
+<figure style="width:136mm;max-width:100%;margin:.5mm auto"><svg viewBox="0 0 552 138" role="img" aria-label="자재 입출고 시트의 4행부터 7행. 금액 열은 비어 있다" font-size="14.5"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs><rect x="1" y="1" width="33" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<rect x="34" y="1" width="86" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="77" y="16" text-anchor="middle" fill="#111">B</text>
+<rect x="120" y="1" width="124" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="182" y="16" text-anchor="middle" fill="#111">D</text>
+<rect x="244" y="1" width="60" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="274" y="16" text-anchor="middle" fill="#111">E</text>
+<rect x="304" y="1" width="66" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="337" y="16" text-anchor="middle" fill="#111">F</text>
+<rect x="370" y="1" width="84" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="412" y="16" text-anchor="middle" fill="#111">G</text>
+<rect x="454" y="1" width="96" height="20" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="502" y="16" text-anchor="middle" fill="#111">H</text>
+<rect x="1" y="21" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="37.5" text-anchor="middle" fill="#111">3</text>
+<rect x="34" y="21" width="86" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="77" y="37.5" text-anchor="middle" fill="#111" font-weight="700">전표번호</text>
+<rect x="120" y="21" width="124" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="182" y="37.5" text-anchor="middle" fill="#111" font-weight="700">자재명</text>
+<rect x="244" y="21" width="60" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="274" y="37.5" text-anchor="middle" fill="#111" font-weight="700">구분</text>
+<rect x="304" y="21" width="66" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="337" y="37.5" text-anchor="middle" fill="#111" font-weight="700">수량</text>
+<rect x="370" y="21" width="84" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="412" y="37.5" text-anchor="middle" fill="#111" font-weight="700">단가</text>
+<rect x="454" y="21" width="96" height="23" rx="0" fill="#f1f4f8" stroke="#333" stroke-width="1"/>
+<text x="502" y="37.5" text-anchor="middle" fill="#111" font-weight="700">금액</text>
+<rect x="1" y="44" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="60.5" text-anchor="middle" fill="#111">4</text>
+<rect x="34" y="44" width="86" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="60.5" text-anchor="start" fill="#111">IN-2601</text>
+<rect x="120" y="44" width="124" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="126" y="60.5" text-anchor="start" fill="#111">베어링 6204</text>
+<rect x="244" y="44" width="60" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="250" y="60.5" text-anchor="start" fill="#111">입고</text>
+<rect x="304" y="44" width="66" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="364" y="60.5" text-anchor="end" fill="#111">25</text>
+<rect x="370" y="44" width="84" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="448" y="60.5" text-anchor="end" fill="#111">3,200</text>
+<rect x="454" y="44" width="96" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="67" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="83.5" text-anchor="middle" fill="#111">5</text>
+<rect x="34" y="67" width="86" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="83.5" text-anchor="start" fill="#111">OT-2601</text>
+<rect x="120" y="67" width="124" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="126" y="83.5" text-anchor="start" fill="#111">SM45C 환봉</text>
+<rect x="244" y="67" width="60" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="250" y="83.5" text-anchor="start" fill="#111">출고</text>
+<rect x="304" y="67" width="66" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="364" y="83.5" text-anchor="end" fill="#111">6</text>
+<rect x="370" y="67" width="84" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="448" y="83.5" text-anchor="end" fill="#111">18,500</text>
+<rect x="454" y="67" width="96" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="90" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="106.5" text-anchor="middle" fill="#111">6</text>
+<rect x="34" y="90" width="86" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="106.5" text-anchor="start" fill="#111">IN-2602</text>
+<rect x="120" y="90" width="124" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="126" y="106.5" text-anchor="start" fill="#111">유압호스 1/2</text>
+<rect x="244" y="90" width="60" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="250" y="106.5" text-anchor="start" fill="#111">입고</text>
+<rect x="304" y="90" width="66" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="364" y="106.5" text-anchor="end" fill="#111">40</text>
+<rect x="370" y="90" width="84" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="448" y="106.5" text-anchor="end" fill="#111">7,400</text>
+<rect x="454" y="90" width="96" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<rect x="1" y="113" width="33" height="23" rx="0" fill="#dfe4e9" stroke="#333" stroke-width="1"/>
+<text x="17" y="129.5" text-anchor="middle" fill="#111">7</text>
+<rect x="34" y="113" width="86" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="40" y="129.5" text-anchor="start" fill="#111">OT-2602</text>
+<rect x="120" y="113" width="124" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="126" y="129.5" text-anchor="start" fill="#111">리니어 가이드</text>
+<rect x="244" y="113" width="60" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="250" y="129.5" text-anchor="start" fill="#111">출고</text>
+<rect x="304" y="113" width="66" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="364" y="129.5" text-anchor="end" fill="#111">9</text>
+<rect x="370" y="113" width="84" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+<text x="448" y="129.5" text-anchor="end" fill="#111">96,000</text>
+<rect x="454" y="113" width="96" height="23" rx="0" fill="#fff" stroke="#333" stroke-width="1"/>
+</svg></figure><p><b>R-18 구매 전표</b>　베어링 6204　12개　1개에 3,200원</p></section>
+<section class="hd-q"><h2><span class="hd-n">1</span>전표 한 줄의 거래금액 = (　　　　　) × (　　　　　) <em class="hd-kind">빈칸</em></h2>
+</section>
+<section class="hd-q"><h2><span class="hd-n">2</span>열 글자와 내용을 이으세요. ㉠ 단가　㉡ 구분(입고·출고)　㉢ 금액　㉣ 수량 <em class="hd-kind">짝짓기</em></h2>
+<p>E → (　　　)　　　F → (　　　)　　　G → (　　　)　　　H → (　　　)</p></section>
+<section class="hd-q"><h2><span class="hd-n">3</span>4행에서 곱할 두 칸에 ○, 답이 들어갈 칸에 △ 하세요. <em class="hd-kind">표시</em></h2>
+</section>
+<section class="hd-q hd-ex"><h2><span class="hd-n">4</span>예제 — 밀폐링 8개를 1개에 450원으로 샀습니다. <em class="hd-kind">풀이를 다 보여 줌</em></h2>
+<p>수량 8<b>개</b> × 단가 450<b>원/개</b> = <b>3,600원</b> → 금액의 단위는 「원」, 「개」는 남지 않는다</p></section>
+<section class="hd-q"><h2><span class="hd-n">5</span>5행과 6행 전표의 거래금액을 손으로 구하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><colgroup><col style="width:8%"><col style="width:20%"><col style="width:22%"><col style="width:28%"><col style="width:22%"></colgroup><thead><tr><th class="c">행</th><th class="c">수량(개)</th><th class="c">단가(원/개)</th><th class="c">계산식</th><th class="c">금액(원)</th></tr></thead><tbody><tr><th class="c">5</th><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr><tr><th class="c">6</th><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">6</span>R-18 베어링 구매 전표의 거래금액을 구하세요. <em class="hd-kind">따라 풀기</em></h2>
+<table><thead><tr><th class="c">수량(개)</th><th class="c">단가(원/개)</th><th class="c">계산식</th><th class="c">금액(원)</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table></section>
+<section class="hd-q"><h2><span class="hd-n">7</span>과제 엑셀을 열고 첫 전표(4행)를 기록하세요. 아직 수식은 넣지 않습니다. <em class="hd-kind">혼자 풀기</em></h2>
+<table><colgroup><col style="width:16%"><col style="width:22%"><col style="width:22%"><col style="width:22%"><col style="width:18%"></colgroup><thead><tr><th class="c">전표번호</th><th class="c">수량이 있는 칸 · 값</th><th class="c">단가가 있는 칸 · 값</th><th class="c">손으로 곱한 금액</th><th class="c">답을 넣을 칸</th></tr></thead><tbody><tr><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td><td class="hd-blank"></td></tr></tbody></table><p>자료가 끝나는 마지막 전표는 (　　　　)행이고 전표번호는 (　　　　　　　　)입니다.</p></section>
+<section class="hd-q"><h2><span class="hd-n">8</span>입고와 출고 금액을 모두 양수로 더하면 무엇이 될까요? <em class="hd-kind">확인</em></h2>
+<p>(　　) 오간 거래의 금액 합계　　　(　　) 창고에 남은 자재의 금액</p></section>
+<footer class="hd-foot"><p><b>파일 과제</b> 7번의 손 계산은 「변경 전 H4 금액」과 맞춰 볼 값입니다. 10주에 활동 기록을 쓸 때까지 보관하세요.</p>
+<p><b>다음 주(6주)</b> 손으로 한 곱셈을 엑셀 수식으로 바꿉니다.</p></footer>
+</article>
+</body></html>
