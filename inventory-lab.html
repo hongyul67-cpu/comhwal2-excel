@@ -11,25 +11,47 @@ nav a,button,.download{display:inline-block;font:inherit;font-weight:650;border:
 .slide{background:var(--pale);border-left:5px solid var(--green);padding:1rem;margin:.7rem 0;font-size:clamp(1.05rem,2vw,1.3rem)}.slide p{max-width:56ch}code{font:1em ui-monospace,monospace;background:#eef3f0;padding:0 .18em}th,td{padding:.4em;border:1px solid var(--edge);text-align:left}th{background:var(--pale)}table{width:100%;border-collapse:collapse;margin:.5em 0}
 fieldset{min-width:0;margin:.8em 0;border:1px solid var(--edge);border-radius:6px}legend,label{font-weight:650}label{display:block;margin:.5em 0}input,textarea{display:block;width:100%;max-width:100%;font:inherit;color:inherit;border:1px solid #829689;border-radius:5px;padding:.35em}.identity label{flex:1 1 120px}textarea{min-height:4.3rem}ol{padding-left:1.35em}li{margin:.5em 0}.line{border-bottom:1px solid #a8b8a8;min-height:1.8em}.paper{display:none}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9d5700;outline-offset:2px}
 @page{size:A4 portrait;margin:14mm}@media print{body,main,#worksheet{margin:0;padding:0;border:0;max-width:none;background:white;color:black}main>:not(#worksheet),.screen{display:none!important}.paper{display:block}body{font:11pt/1.5 sans-serif}.line{min-height:12mm}td{height:13mm}h2{font-size:18pt}li{margin:2mm 0}th,td{border-color:#777}}
+.slide small{color:#33513f;font-weight:650}.slide ol{margin:.35rem 0}.slide li{margin:.25rem 0}.quick{border-top:1px solid var(--edge);padding:.8rem 0}.quick p{margin:.3rem 0}.quick button{margin:.25rem .4rem .25rem 0}.quick [role=status]{font-weight:650}.practice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.2rem 1.4rem}
+#worksheet td{font-variant-numeric:tabular-nums}@media print{body{font-size:10.5pt;line-height:1.4}h2{font-size:15pt}td{height:11.5mm}table{font-size:10pt;margin:1.5mm 0}li{margin:1mm 0}.line{min-height:10.5mm}caption{text-align:left;font-weight:700}}
 </style></head>
 <body><main>
 <header><a href="excel-files.html">컴활 2급 엑셀 예제</a><h1>자재 입출고표에 계산식 입력하기</h1>
-<p>컴활 2급 3~5차시. 자재 입출고 전표 40건의 거래금액을 계산하고, 수량 정정이 합계에 반영되는지 확인합니다.</p>
-<nav aria-label="수업 자료"><a href="#slides">설명 슬라이드</a><a href="#worksheet">인쇄 학습지</a><a href="#assignment">파일 과제</a></nav></header>
+<p>컴활 2급 · 집중 수업 3~5차시 · 학기 편성 5~10주. 자재 입출고 전표 40건의 거래금액을 계산하고, 수량 정정이 합계에 반영되는지 확인합니다.</p>
+<nav aria-label="수업 자료"><a href="#slides">설명 슬라이드</a><a href="#practice">주차별 연습</a><a href="#worksheet">인쇄 학습지</a><a href="#assignment">파일 과제</a><a href="handout/w05.html">주차별 유인물</a><a href="handout/m2-plus.html">보충지</a></nav></header>
 <section id="slides"><h2>설명 슬라이드</h2>
-<article class="slide"><h3 id="slide-title"></h3><p id="slide-body"></p><p id="question"></p></article>
+<article class="slide"><small>5주 · 1차시</small><h3>거래금액은 무엇을 곱할까?</h3><p>전표 한 줄의 <b>거래금액 = 수량 × 단가</b>입니다. 엑셀에서는 열 글자와 행 번호로 칸을 부릅니다. 수량은 F열, 단가는 G열, 금액은 H열에 있습니다.</p><p>시범: 패킹 6개의 단가가 500원이면 한 전표의 금액은 3,000원입니다. 단위 「개」는 사라지고 「원」이 남습니다.</p><p><b>수량이 두 배가 되면 같은 전표의 거래금액은 어떻게 될까요?</b></p></article>
+<article class="slide" hidden><small>5주 · 2차시</small><h3>열 이름을 읽고 칸 주소로 부르기</h3><ol><li>과제 엑셀을 열고 아래쪽 「자재입출고」 시트 탭을 누릅니다.</li><li>3행의 열 이름을 왼쪽부터 읽고 「수량」「단가」「금액」의 열 글자를 적습니다.</li><li>첫 전표의 수량 칸을 누르면 왼쪽 위 <b>이름 상자</b>에 F4가 보입니다.</li><li>Ctrl+↓를 눌러 자료의 마지막 행으로 내려가 행 번호를 읽습니다.</li></ol><p><a style="display:inline-block" href="files/week/w05-start_v1.xlsx" download="컴활2급_05주_시작_v1.xlsx">5주 시작 파일(엑셀) 내려받기</a>　<a style="display:inline-block" href="handout/w05.html">5주 유인물</a></p><p><b>「수량 칸」이라고만 말하면 짝이 다른 전표를 볼 수 있습니다. 어떻게 말하면 한 칸만 가리킬까요?</b></p></article>
+<article class="slide" hidden><small>6주 · 1차시</small><h3>다음 전표로 수식 채우기</h3><p>칸에 숫자 대신 <b>주소</b>를 쓰면 입력값이 바뀔 때 결과도 다시 계산됩니다. 수식은 <b>=</b>로 시작합니다.</p><p>시범: 다른 표에서 C8이 수량, D8이 단가라면 <code>=C8*D8</code>로 계산합니다. 한 줄 아래로 채우면 <code>=C9*D9</code>가 됩니다.</p><p><b>채운 칸의 수식에서 두 주소의 행 번호가 서로 다르면 무엇이 잘못된 것일까요?</b></p></article>
+<article class="slide" hidden><small>6주 · 2차시</small><h3>칸을 눌러 수식 만들기</h3><ol><li>H4를 누르고 <b>=</b>를 입력합니다.</li><li>F4를 누르고 <b>*</b>를 입력한 뒤 G4를 누르고 Enter를 누릅니다.</li><li>H4를 다시 눌러 입력줄에 =F4*G4가 있는지 봅니다.</li><li>채우기 핸들을 한 칸 아래로 끌고 H5의 입력줄에서 두 주소의 행을 확인합니다.</li></ol><p><a style="display:inline-block" href="files/week/w06-start_v1.xlsx" download="컴활2급_06주_시작_v1.xlsx">6주 시작 파일(엑셀) 내려받기</a>　<a style="display:inline-block" href="handout/w06.html">6주 유인물</a></p><p><b>H4에 80000을 직접 입력해도 화면은 같습니다. 무엇이 다를까요?</b></p></article>
+<article class="slide" hidden><small>7주 · 1차시</small><h3>끝까지 채웠는지 행 번호로 센다</h3><p>자료의 건수는 <b>마지막 행 번호 − 첫 행 번호 + 1</b>입니다. 마지막 행까지 수식이 있는지, 중간에 숫자만 있거나 다른 행을 가리키는 칸이 없는지 봅니다.</p><p>시범: 3행부터 14행까지 자료가 있으면 14 − 3 + 1 = 12건입니다. 11건이라고 세면 첫 행을 빠뜨린 것입니다.</p><p><b>화면의 값이 맞아 보여도 수식을 확인해야 하는 까닭은 무엇일까요?</b></p></article>
+<article class="slide" hidden><small>7주 · 2차시</small><h3>두 번 눌러 채우고 수식 보기로 훑기</h3><ol><li>H4를 누르고 채우기 핸들을 <b>두 번 누릅니다</b>. 옆 열에 자료가 있는 데까지 채워집니다.</li><li>Ctrl+↓로 마지막 칸에 가서 43행인지 봅니다.</li><li><b>Ctrl+`</b>(숫자 1 왼쪽 키)를 눌러 모든 칸을 수식으로 봅니다.</li><li>행 번호가 어긋나거나 숫자만 있는 칸이 없는지 훑고 Ctrl+`로 돌아옵니다.</li></ol><p><a style="display:inline-block" href="files/week/w07-start_v1.xlsx" download="컴활2급_07주_시작_v1.xlsx">7주 시작 파일(엑셀) 내려받기</a>　<a style="display:inline-block" href="handout/w07.html">7주 유인물</a></p><p><b>화면의 값이 모두 맞는데도 수식 보기로 확인하는 까닭은 무엇일까요?</b></p></article>
+<article class="slide" hidden><small>8주 · 1차시</small><h3>마지막 거래까지 합산하기</h3><p>합계를 낼 때는 <b>첫 금액 칸부터 마지막 금액 칸까지</b> 지정합니다. 합계를 쓰는 칸은 범위에 넣지 않습니다.</p><p>시범: 세 거래가 E8~E10에 있으면 <code>=SUM(E8:E10)</code>으로 합산합니다.</p><p><b>합계를 쓰는 칸까지 범위에 넣으면 어떤 문제가 생길까요?</b></p></article>
+<article class="slide" hidden><small>8주 · 2차시</small><h3>SUM 범위를 끌어 정하기</h3><ol><li>H44를 누르고 <b>=SUM(</b>까지 입력합니다.</li><li>H4를 누른 채 H43까지 끌고 <b>)</b>와 Enter를 누릅니다.</li><li>H44를 두 번 눌러 색 테두리가 4행부터 43행까지 감싸는지 봅니다.</li><li>표 아래 「금액 채점」 칸은 범위에 들어가지 않았는지 확인하고 Esc를 누릅니다.</li></ol><p><a style="display:inline-block" href="files/week/w08-start_v1.xlsx" download="컴활2급_08주_시작_v1.xlsx">8주 시작 파일(엑셀) 내려받기</a>　<a style="display:inline-block" href="handout/w08.html">8주 유인물</a></p><p><b>합계 칸 바로 위에 새 전표를 한 줄 더 넣는다면 범위는 어떻게 확인할까요?</b></p></article>
+<article class="slide" hidden><small>9주 · 1차시</small><h3>전표를 고친 뒤 검산하기</h3><p>고치기 <b>전</b>의 금액과 합계를 먼저 적습니다. 수량 한 칸을 고친 뒤, <b>늘어난 수량 × 단가</b>가 합계의 증가분과 같은지 비교합니다.</p><p>시범: 단가 900원인 부품을 4개에서 6개로 고치면 합계는 2 × 900 = 1,800원 늘어야 합니다.</p><p><b>합계가 그대로라면 어느 칸의 수식부터 볼까요?</b></p></article>
+<article class="slide" hidden><small>9주 · 2차시</small><h3>고치기 전 값을 적고 한 칸만 바꾸기</h3><ol><li>H4와 H44의 값을 먼저 종이에 적습니다.</li><li>늘어난 수량 × 단가로 변화량을 예측해 적습니다.</li><li>F4만 28로 고치고 Enter를 누릅니다. 다른 칸은 건드리지 않습니다.</li><li>두 값의 차이가 예측과 같은지 봅니다. 다르면 Ctrl+Z로 되돌려 수식을 확인합니다.</li></ol><p><a style="display:inline-block" href="files/week/w09-start_v1.xlsx" download="컴활2급_09주_시작_v1.xlsx">9주 시작 파일(엑셀) 내려받기</a>　<a style="display:inline-block" href="handout/w09.html">9주 유인물</a></p><p><b>예측과 실제가 다르면 예측과 수식 가운데 무엇부터 다시 볼까요?</b></p></article>
+<article class="slide" hidden><small>10주 · 1차시</small><h3>다시 열어 수식과 이름을 맞춘다</h3><p>저장한 파일을 <b>닫았다가 다시 열어</b> 마지막 전표와 합계 칸에 수식이 남았는지 봅니다. 활동 기록에는 실제로 제출할 파일의 이름을 씁니다.</p><p>시범: 합계 칸의 입력줄에 숫자 8200만 있으면 수식이 사라진 것입니다. <code>=SUM(…)</code>을 다시 넣고 새 버전으로 저장합니다.</p><p><b>원본, 어제 저장한 파일, 오늘 고친 파일 가운데 어느 것을 내야 할까요?</b></p></article>
+<article class="slide" hidden><small>10주 · 2차시</small><h3>닫았다 다시 열어 제출 준비하기</h3><ol><li>F12(다른 이름으로 저장)를 누르고 <b>반_번호_이름_입출고_v3</b>으로 저장합니다.</li><li>엑셀을 닫고 폴더에서 방금 저장한 파일을 다시 엽니다.</li><li>H43과 H44를 눌러 입력줄에 수식이 있는지 봅니다.</li><li>활동 기록 화면에서 같은 파일을 고르고 입력줄의 수식을 그대로 옮겨 씁니다.</li></ol><p><a style="display:inline-block" href="files/week/w10-start_v1.xlsx" download="컴활2급_10주_시작_v1.xlsx">10주 시작 파일(엑셀) 내려받기</a>　<a style="display:inline-block" href="handout/w10.html">10주 유인물</a></p><p><b>활동 기록만 내고 엑셀을 내지 않으면 선생님은 무엇을 확인할 수 없을까요?</b></p></article>
 <div class="buttons"><button id="prev">이전 장</button><span id="position" role="status"></span><button id="next">다음 장</button></div></section>
+<section id="practice"><h2>주차별 연습</h2><p>유인물과 다른 예로 한 문항씩 풀어 보세요. 한 번 고르면 풀이가 나옵니다.</p><div class="practice-grid"><div class="quick" data-correct="0" data-explanation="금액을 넣을 E7이 아니라 같은 행의 수량 C7과 단가 D7을 곱합니다."><small>5주 · 열 찾기</small><p><b>수량 C열, 단가 D열, 금액 E열인 표에서 7행의 금액을 구할 때 쓰는 두 칸은?</b></p><button type="button">C7과 D7</button><button type="button">D7과 E7</button><p role="status"></p></div>
+<div class="quick" data-correct="1" data-explanation="칸의 주소를 쓴 수식만 값이 바뀔 때 다시 계산됩니다."><small>6주 · 첫 수식</small><p><b>C5에 수량, D5에 단가가 있다. 수량을 고쳐도 다시 계산되는 것은?</b></p><button type="button">=30*250</button><button type="button">=C5*D5</button><p role="status"></p></div>
+<div class="quick" data-correct="1" data-explanation="25 − 6 + 1 = 20건입니다. 첫 행도 셉니다."><small>7주 · 행 수</small><p><b>6행부터 25행까지 전표가 있다. 모두 몇 건인가?</b></p><button type="button">19건</button><button type="button">20건</button><p role="status"></p></div>
+<div class="quick" data-correct="1" data-explanation="9행의 금액이므로 두 주소가 모두 9행이어야 합니다."><small>7주 · 어긋난 수식</small><p><b>9행의 수식이 =C9*D8이다. 고칠 곳은?</b></p><button type="button">C9를 C8로</button><button type="button">D8을 D9로</button><p role="status"></p></div>
+<div class="quick" data-correct="0" data-explanation="합계를 쓰는 E26까지 넣으면 자기 자신을 더하는 순환 참조가 됩니다."><small>8주 · 합계 범위</small><p><b>금액이 E6~E25에 있고 합계를 E26에 넣는다. 바른 수식은?</b></p><button type="button">=SUM(E6:E25)</button><button type="button">=SUM(E6:E26)</button><p role="status"></p></div>
+<div class="quick" data-correct="1" data-explanation="줄어든 수량 3 × 700원 = 2,100원만큼 줄어듭니다."><small>9주 · 검산</small><p><b>단가 700원인 품목의 수량을 12에서 9로 고쳤다. 합계는?</b></p><button type="button">6,300원이 된다</button><button type="button">2,100원 줄어든다</button><p role="status"></p></div>
+<div class="quick" data-correct="0" data-explanation="숫자만 있으면 수량을 고쳐도 합계가 바뀌지 않습니다."><small>10주 · 다시 열기</small><p><b>다시 연 파일의 합계 칸 입력줄에 숫자만 있다. 할 일은?</b></p><button type="button">SUM 수식을 다시 넣고 새 버전으로 저장한다</button><button type="button">숫자가 맞으니 그대로 낸다</button><p role="status"></p></div></div></section>
 <section id="worksheet"><h2>자재 입출고 계산 학습지</h2>
 <p class="paper">반 __________　번호 ______　이름 ______________</p>
 <p>엑셀의 ‘자재입출고’ 시트를 엽니다. 이번 합계에는 입고와 출고 전표의 거래금액을 모두 양수로 더합니다.</p>
 <ol>
-<li><b>3차시 · 전표 한 줄 계산.</b> 수량(F열)과 단가(G열)를 참조해 금액(H4)을 계산합니다. 43행까지 수식을 채우고 마지막 전표의 수식을 확인하세요.</li>
-<li><b>4차시 · 40건 합계.</b> G44에 ‘거래금액 합계’를 쓰고 H44에 금액 열을 합산하는 수식을 입력하세요. 첫 행·마지막 행을 짚어 봅니다.</li>
-<li><b>5차시 · 수량 정정.</b> 먼저 변경 전 금액과 합계를 기록하세요. 첫 전표 IN-2601의 수량(F4)을 25에서 28로 고친 뒤, 두 결과를 다시 기록하세요.</li>
+<li><b>5~7주 · 전표 한 줄 계산.</b> 수량(F열)과 단가(G열)를 참조해 금액(H4)을 계산합니다. 43행까지 수식을 채우고 마지막 전표의 수식을 확인하세요.</li>
+<li><b>8주 · 40건 합계.</b> G44에 ‘거래금액 합계’를 쓰고 H44에 금액 열을 합산하는 수식을 입력하세요. 첫 행·마지막 행을 짚어 봅니다.</li>
+<li><b>9주 · 수량 정정.</b> 먼저 변경 전 금액과 합계를 기록하세요. 첫 전표 IN-2601의 수량(F4)을 25에서 28로 고친 뒤, 두 결과를 다시 기록하세요.</li>
+<li><b>10주 · 다시 열어 확인.</b> 새 이름으로 저장한 파일을 닫았다가 다시 열고, H43과 H44의 입력줄에 수식이 남았는지 봅니다.</li>
 </ol>
+<table><caption>엑셀을 열기 전에 손으로 곱해 보기 (첫 두 전표와 마지막 전표)</caption><thead><tr><th>행</th><th>B 전표번호</th><th>D 자재명</th><th>E 구분</th><th>F 수량</th><th>G 단가</th><th>수량 × 단가(원)</th></tr></thead><tbody><tr><td>4</td><td>IN-2601</td><td>베어링 6204</td><td>입고</td><td>25</td><td>3,200</td><td></td></tr><tr><td>5</td><td>OT-2601</td><td>SM45C 환봉</td><td>출고</td><td>6</td><td>18,500</td><td></td></tr><tr><td>43</td><td>OT-2620</td><td>타이밍벨트</td><td>출고</td><td>120</td><td>8,600</td><td></td></tr></tbody></table>
 <table><caption>실습 기록 (금액 단위는 원)</caption><thead><tr><th scope="col">엑셀에서 확인할 칸</th><th scope="col">입력된 수식</th></tr></thead><tbody><tr><td>마지막 전표 H43</td><td></td></tr><tr><td>합계 H44</td><td></td></tr></tbody></table>
 <table><thead><tr><th>기록 시점</th><th>금액 H4</th><th>합계 H44</th></tr></thead><tbody><tr><td>수량 정정 전</td><td></td><td></td></tr><tr><td>수량 정정 후</td><td></td><td></td></tr></tbody></table>
-<p>합계가 얼마나 변했나요? 바뀐 수량과 단가로 그 차이를 검산하세요.</p><div class="line"></div>
+<p>합계가 얼마나 변했나요? 바뀐 수량과 단가로 그 차이를 검산하세요.</p><div class="line"></div><p>다시 열어 확인한 제출 파일의 이름을 쓰세요.</p><div class="line"></div>
 <button class="screen" id="printSheet">빈 학습지 A4 인쇄</button></section>
 <section id="assignment"><h2>파일 과제</h2><p>예제를 내려받아 ‘자재입출고’ 시트에서 위 세 작업을 마치고 <b>반_번호_이름_입출고_v3.xlsx</b>처럼 새 이름으로 저장하세요. 완성한 엑셀과 아래 활동기록 두 파일을 선생님이 안내한 곳에 함께 냅니다.</p>
 <a class="download" href="files/g2-02-basic-inventory.xlsx" download="2급_02_기본작업_자재입출고_v2.xlsx">자재 입출고 엑셀 예제 내려받기</a>
@@ -45,22 +67,21 @@ fieldset{min-width:0;margin:.8em 0;border:1px solid var(--edge);border-radius:6p
 <button class="primary" type="submit">활동기록 내려받기</button><p role="status" id="notice"></p></form></section>
 </main><script>
 'use strict';
-const slides=[
- ['3차시 · 거래금액은 무엇을 곱할까?', '예를 들어 패킹 6개의 단가가 500원이면 한 전표의 금액은 3,000원입니다. 엑셀에서는 수량과 단가가 적힌 셀을 참조하면 입력값이 바뀔 때 결과도 달라집니다.', '발문　수량이 두 배가 되면 같은 전표의 거래금액은 어떻게 될까요?'],
- ['3차시 · 다음 전표로 수식 채우기', '다른 표에서 C8이 수량, D8이 단가라면 =C8*D8로 계산합니다. 한 줄 아래로 채우면 =C9*D9가 됩니다. 수식 입력줄에서 두 주소의 행 번호를 확인하세요.', '활동　실습 파일에서 첫 전표와 마지막 전표에 들어 있는 열과 행을 짚으세요.'],
- ['4차시 · 마지막 거래까지 합산하기', '합계를 낼 때는 첫 금액 셀부터 마지막 금액 셀까지 지정합니다. 예를 들어 세 거래가 E8~E10에 있으면 =SUM(E8:E10)으로 합산합니다.', '발문　합계 셀까지 범위에 넣으면 어떤 문제가 생길까요? 실습 파일에는 전표가 몇 행까지 있는지 확인하세요.'],
- ['5차시 · 전표를 고친 뒤 검산하기', '정정 전 금액과 합계를 먼저 적으세요. 수량 한 칸을 고친 뒤, 늘어난 수량에 단가를 곱한 값과 전체 합계의 증가분을 비교합니다.', '활동　실습 파일을 다시 열어 변경 후 금액과 수식이 남았는지 확인하세요.']
-];
+const slides=Array.from(document.querySelectorAll('.slide'));
 let page=0;
 function showSlide(){
- const [title,body,question]=slides[page];
- document.getElementById('slide-title').textContent=title;
- document.getElementById('slide-body').textContent=body;
- document.getElementById('question').textContent=question;
+ slides.forEach((slide,i)=>{slide.hidden=i!==page});
  document.getElementById('position').textContent=(page+1)+' / '+slides.length;
  document.getElementById('prev').disabled=page===0;
  document.getElementById('next').disabled=page===slides.length-1;
 }
+document.querySelectorAll('.quick').forEach(card=>{
+ const choices=card.querySelectorAll('button');
+ choices.forEach((button,index)=>button.addEventListener('click',()=>{
+  choices.forEach(choice=>{choice.disabled=true});
+  card.querySelector('[role=status]').textContent=(index===Number(card.dataset.correct)?'맞았습니다. ':'다시 살펴보세요. ')+card.dataset.explanation;
+ }));
+});
 document.getElementById('prev').onclick=()=>{page--;showSlide()};
 document.getElementById('next').onclick=()=>{page++;showSlide()};
 document.getElementById('printSheet').onclick=()=>window.print();
@@ -90,4 +111,4 @@ form.addEventListener('submit',event=>{
  document.getElementById('notice').textContent='활동기록을 만들었습니다. '+file.name+' 파일과 함께 전달하세요.';
 });
 </script><script src="https://hongyul67-cpu.github.io/links/answer-submit.js" defer></script>
-</body></html>
+<script src="https://hongyul67-cpu.github.io/links/lesson-nav.js" defer></script></body></html>
