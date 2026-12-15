@@ -512,6 +512,22 @@ function slideFig(s) {
       alert('수업자료를 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.'); return;
     }
     var ALL = window.LESSON, LF = window.LESSFIG || {}, units = [];
+    // 수업과 다른 사례의 통합 문서는 응용으로 표시한다. 파일 버전은 함수 연습 화면과 공유한다.
+    ALL.forEach(function (s) {
+      var items = s.materials || [];
+      items.forEach(function (item) {
+        if (!/\.xlsx$/i.test(item.url)) return;
+        var match = item.url.match(/g2-fx-0(\d)-/);
+        if (match && FX_FILES[Number(match[1]) - 1]) {
+          item.url = new URL(fxFile(FX_FILES[Number(match[1]) - 1][0]).href, location.href).href;
+        }
+        if (item.label.indexOf('응용') !== 0) item.label = '응용 · ' + item.label;
+      });
+      if (/개수를 세는 함수/.test(s.t) && !items.some(function (e) { return e.url.includes('g2-fx-02'); })) {
+        items.push({ label: '응용 · 통계 함수 실습', url: new URL(fxFile('통계').href, location.href).href });
+      }
+      s.materials = items;
+    });
   /* 그림·캡션·발문·퀴즈 글자에 그 장 빈칸({{답}})이 있으면 빈칸을 다 열 때까지 흐림 — 띄어쓰기·기호는 빼고 견준다(12-09) */
   var giNorm = function (x) { return String(x).replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/[\s·,()\[\]~\-–—→\/:.「」]+/g, ''); };
   var giLeak = function (txt, pts) {
@@ -544,7 +560,7 @@ function slideFig(s) {
                 run:{ kind:'blank' } });
     BoardPro.open({
       title:'📽️ 컴활 2급 실기 · 수업 슬라이드',
-      sub:'요점 → <b>발문</b> → 퀴즈 → 정답을 하나씩 엽니다. 화면 어디든 바로 판서됩니다.<br>'+
+      sub:'그림과 요점을 설명한 뒤 <b>같이 복습하자</b>에서 질문과 근거를 차례로 엽니다. 화면 어디든 바로 판서됩니다.<br>'+
           '요점 속 <b>파란 빈칸</b>은 눌러야 답이 보입니다.',
       menu: menu,
       fig: function (s) {

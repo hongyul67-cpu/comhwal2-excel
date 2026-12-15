@@ -32,8 +32,8 @@ var FX_MORE = {
 function fxFile(cat) {
   for (var i = 0; i < FX_FILES.length; i++) if (FX_FILES[i][0] === cat) {
     var n = ('0' + (i + 1)).slice(-2);
-    return { href: 'files/fx/g2-fx-' + n + '-' + FX_FILES[i][1] + '.xlsx',
-             dl: '2급_함수연습_' + n + '_' + FX_FILES[i][2] + '_v1.xlsx', short: FX_FILES[i][2] };
+    return { href: 'files/fx/g2-fx-' + n + '-' + FX_FILES[i][1] + (i === 1 || i === 3 ? '_v2' : '') + '.xlsx',
+             dl: '2급_함수연습_' + n + '_' + FX_FILES[i][2] + (i === 1 || i === 3 ? '_v2.xlsx' : '_v1.xlsx'), short: FX_FILES[i][2] };
   }
   return null;
 }
@@ -127,9 +127,11 @@ function renderProblem() {
   $('pgFill').style.width = (state.idx / total * 100) + '%';
   $('catTag').textContent = p.cat;
   $('pTitle').textContent = p.title;
-  $('pPrompt').innerHTML = p.prompt + (isMulti() ?
+  var required = funcsIn(p.answer);
+  $('pPrompt').innerHTML = p.prompt + '<div class="fillnote">셀 주소를 사용하세요.' +
+    (required.length ? ' 사용할 함수 <b>' + required.join(' · ') + '</b>' : '') + '</div>' + (isMulti() ?
     '<div class="fillnote">⬇ <b>' + firstAddr() + '</b> 에 수식을 넣고 <b>채우기 핸들</b>(노란 칸 오른쪽 아래 ■)을 <b>' +
-    lastAddr() + '</b> 까지 끌어내리세요. 사람마다 결과가 다르게 나와야 합니다.</div>' : '');
+    lastAddr() + '</b> 까지 끌어내리세요. 각 행의 값에 맞게 계산되었는지 확인하세요.</div>' : '');
   $('fb').innerHTML = '';
   renderSheet(p);
 
@@ -356,7 +358,8 @@ function shapeHint(raw, answer) {
 }
 function valEqual(a, b) {
   if (typeof a === 'number' && typeof b === 'number') return Math.abs(a - b) < 1e-9;
-  // 숫자 문자열 허용
+  // 코드에서 왼쪽 0을 지운 값은 다른 결과다.
+  if ((typeof a === "string" && /^0[0-9]/.test(a)) || (typeof b === "string" && /^0[0-9]/.test(b))) return a === b;
   var na = Number(a), nb = Number(b);
   if (!isNaN(na) && !isNaN(nb) && String(a).trim() !== '' && String(b).trim() !== '') return Math.abs(na - nb) < 1e-9;
   return String(a).trim() === String(b).trim();
@@ -369,6 +372,12 @@ function checkAnswer() {
   var shape = shapeHint(raw, p.answer);
   if (shape) { flash('<b>✋ 잠깐요</b> · ' + shape, 'no'); return; }
   var r0 = state.tr.r0, r1 = state.tr.r1;
+  if ((p.id === 'rank1' || p.id === 'rank2') && !/\$B\$2\s*:\s*\$B\$5/i.test(stripText(raw))) {
+    flash('지시한 순위 범위의 열과 행을 모두 절대 참조로 고정하세요.', 'no'); return;
+  }
+  if (p.id === 'dsum_field' && !/(?:^|[^A-Z0-9])\$?D\$?1\s*[,)]/i.test(stripText(raw))) {
+    flash('계산할 필드는 지시한 머리글 셀을 참조하세요.', 'no'); return;
+  }
   var first = XLEngine.evaluate(raw, p.grid);
   if ('error' in first && (!isMulti() || looksIncomplete(raw))) {
     cellError(first.error);
@@ -404,7 +413,7 @@ function checkAnswer() {
     /* 수업용은 앞뒤로 오갈 수 있어 같은 문제를 두 번 맞혀도 점수가 중복되지 않게 한다 */
     if (!state.marked[state.idx]) { state.marked[state.idx] = 1; state.correct++; }
     $('scoreLabel').textContent = state.correct + '점';
-    finish(isMulti() ? '<b>✅ 정답!</b> ' + rows.length + '칸 모두 맞았어요. 사람마다 다른 결과가 제대로 나왔습니다.'
+    finish(isMulti() ? '<b>✅ 정답!</b> ' + rows.length + '칸 모두 맞았어요. 각 행의 계산 결과가 모두 맞습니다.'
                      : '<b>✅ 정답!</b> 노란 칸에 나온 계산 결과: <b>' + escapeHtml(myFirst) + '</b>', 'ok', p);
     return;
   }
